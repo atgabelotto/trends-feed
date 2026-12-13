@@ -1,620 +1,618 @@
-<?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0">
-  <channel>
-    <title>Daily Social Trends</title>
-    <link>https://atgabelotto.github.io/trends-feed/</link>
-    <description>Daily raw social trends across Instagram, TikTok, Pinterest and YouTube, whittled from 100+ candidates to 50 new trends by virality, growth rate and sentiment, plus up to 5 Signals (still trending after 1 week) and up to 5 Evergreens (still trending after 2 weeks, expiring after 3 weeks). Client tags are filters for the reader, not a filter on the feed.</description>
-    <language>en-ca</language>
-    <lastBuildDate>Sat, 12 Dec 2026 16:57:37 +0000</lastBuildDate>
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+<channel>
+<title>Daily Social Trends</title>
+<link>https://atgabelotto.github.io/trends-feed/</link>
+<description>Daily raw social trends across Instagram, TikTok, Pinterest and YouTube, whittled from 100+ candidates to 50 new trends by virality, growth rate and sentiment, plus up to 5 Signals (still trending after 1 week) and up to 5 Evergreens (still trending after 2 weeks, expiring after 3 weeks). Client tags are filters for the reader, not a filter on the feed.</description>
+<language>en-ca</language>
+<lastBuildDate>Sun, 13 Dec 2026 16:58:23 +0000</lastBuildDate>
+<item>
+<title>Brawl Stars — Ruby and Rey Love Story! (Brawl Stars Animation)</title>
+<link>https://www.youtube.com/watch?v=BQmJMrhHOK0</link>
+<guid isPermaLink="true">https://www.youtube.com/watch?v=BQmJMrhHOK0</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. 17.06M in 33 hours (~518K/hr on PlayerSells), #1 on Channellytics, ChartsList (94 countries) and WorldTopVideo. Engagement: 17.06M views (verified). Score: virality 5/5 + growth 5/5 + sentiment 5/5 = 15/15.</description>
+<category>youtube</category>
+<category>culture</category>
+<category>New</category>
+</item>
+<item>
+<title>Various creators — jacky liang subway search — +490% this week, popularity 42.7M</title>
+<link>https://nextbig.io/trending-on-tiktok</link>
+<guid isPermaLink="true">https://nextbig.io/trending-on-tiktok</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. Holds #2 at +490% / 42.7M, unchanged since Dec 12. Engagement: +490% this week, popularity 42.7M (TikTok search index), #2 rising search (verified). Score: virality 5/5 + growth 5/5 + sentiment 4/5 = 14/15.</description>
+<category>tiktok</category>
+<category>culture</category>
+<category>New</category>
+</item>
+<item>
+<title>Don Toliver — VOGUE (feat. Tame Impala &amp; FKA Twigs)</title>
+<link>https://virlo.ai/data/trending-songs-on-instagram</link>
+<guid isPermaLink="true">https://virlo.ai/data/trending-songs-on-instagram</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. Surges #3 to #2 vs Dec 12, count more than doubling 39 to 82; also breakout 82 of 88 uses in 7d and #3 Tracygram Global at 44K Reels. Engagement: 82 new Reels in 7 days, #2 of 300 sounds (Virlo Dec 13, 12:03 UTC rebuild; was 39, #3 on Dec 12) (verified). Score: virality 5/5 + growth 5/5 + sentiment 4/5 = 14/15. Sound: VOGUE (feat. Tame Impala &amp; FKA Twigs).</description>
+<category>instagram</category>
+<category>culture</category>
+<category>New</category>
+</item>
+<item>
+<title>Power Star Pawan Singh — मोर करेजा हो | Power Star #Pawan Singh | Mor Kareja Ho | Ft. Priya Raghuwanshi | New Bhojpuri Song</title>
+<link>https://kworb.net/youtube/</link>
+<guid isPermaLink="true">https://kworb.net/youtube/</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. Kworb's #1 music video of the last 24h again at 30.72M, more than double yesterday's 14.22M. Engagement: 30.72M views in 24h (verified). Score: virality 5/5 + growth 5/5 + sentiment 4/5 = 14/15.</description>
+<category>youtube</category>
+<category>other</category>
+<category>New</category>
+</item>
+<item>
+<title>Crafter Duck GARAGE — I Cut Off Her Stuck Bracelet and Turned It Into a Silver Chain!</title>
+<link>https://www.youtube.com/watch?v=Iz0EbvPojJg</link>
+<guid isPermaLink="true">https://www.youtube.com/watch?v=Iz0EbvPojJg</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. NEW #1 on ChartsList Shorts at 63.6M; ShortsTrends counts +39.9M in 24h — the day's biggest Short by far. Engagement: 63.6M views (verified). Score: virality 5/5 + growth 5/5 + sentiment 4/5 = 14/15.</description>
+<category>youtube</category>
+<category>other</category>
+<category>New</category>
+</item>
+<item>
+<title>Keshav Shashi Vlogs — मां अपनी शक्तियों का उपयोग करते हुए 😜🤪 Comedy Shorts #funny #comedy #viral #trending #shorts</title>
+<link>https://www.youtube.com/watch?v=bevyhD-Gews</link>
+<guid isPermaLink="true">https://www.youtube.com/watch?v=bevyhD-Gews</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. NEW at #5 on ChartsList Shorts with 34.3M views. Engagement: 34.3M views (verified). Score: virality 5/5 + growth 5/5 + sentiment 4/5 = 14/15.</description>
+<category>youtube</category>
+<category>comedy</category>
+<category>New</category>
+</item>
+<item>
+<title>KrussPop — Dad made his day theirs 🥹😭❤️</title>
+<link>https://www.youtube.com/watch?v=vv0sPPljsh0</link>
+<guid isPermaLink="true">https://www.youtube.com/watch?v=vv0sPPljsh0</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. NEW heartwarming dad Short at 21.5M on ChartsList. Engagement: 21.5M views (verified). Score: virality 5/5 + growth 4/5 + sentiment 5/5 = 14/15.</description>
+<category>youtube</category>
+<category>comedy</category>
+<category>New</category>
+</item>
+<item>
+<title>Tenderwick — I can't handle how sweet this is 🥹🧥 #heartwarming #toddler #dad</title>
+<link>https://www.youtube.com/watch?v=WUjKOuCz1bo</link>
+<guid isPermaLink="true">https://www.youtube.com/watch?v=WUjKOuCz1bo</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. NEW toddler-and-dad Short at 21.4M — heartwarming dad content is the week's Shorts lane. Engagement: 21.4M views (verified). Score: virality 5/5 + growth 4/5 + sentiment 5/5 = 14/15.</description>
+<category>youtube</category>
+<category>comedy</category>
+<category>New</category>
+</item>
+<item>
+<title>MrBeast — Can You Cut It Perfectly in Half?</title>
+<link>https://shortstrends.com/</link>
+<guid isPermaLink="true">https://shortstrends.com/</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. New MrBeast Short: +8.3M in its first day on ShortsTrends. Engagement: 8.3M views (verified). Score: virality 5/5 + growth 5/5 + sentiment 4/5 = 14/15.</description>
+<category>youtube</category>
+<category>other</category>
+<category>New</category>
+</item>
+<item>
+<title>JLaservideo — Everything I Made In 2026</title>
+<link>https://www.youtube.com/watch?v=79MN901IlXk</link>
+<guid isPermaLink="true">https://www.youtube.com/watch?v=79MN901IlXk</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. 3.6M in 22 hours on Kabo — year-in-review maker format landing early. Engagement: 3.6M views (verified). Score: virality 4/5 + growth 5/5 + sentiment 5/5 = 14/15.</description>
+<category>youtube</category>
+<category>other</category>
+<category>New</category>
+</item>
+<item>
+<title>IGN — The Witcher 4 - Official Story Trailer | The Game Awards 2026</title>
+<link>https://www.youtube.com/watch?v=-98iY1V__Dk</link>
+<guid isPermaLink="true">https://www.youtube.com/watch?v=-98iY1V__Dk</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. 7.74M (~122K/hr), trending in 54 countries on ChartsList. Engagement: 7.74M views (verified). Score: virality 5/5 + growth 4/5 + sentiment 5/5 = 14/15.</description>
+<category>youtube</category>
+<category>culture</category>
+<category>New</category>
+</item>
+<item>
+<title>GothamChess — New Gotham Chess Bot (It's Terrifying)</title>
+<link>https://www.youtube.com/watch?v=Y2WtSyRuR7o</link>
+<guid isPermaLink="true">https://www.youtube.com/watch?v=Y2WtSyRuR7o</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. 6.47M across 54 countries on ChartsList, +4.7M in 24h on WorldTopVideo — chess wave keeps climbing. Engagement: 6.47M views (verified). Score: virality 5/5 + growth 5/5 + sentiment 4/5 = 14/15.</description>
+<category>youtube</category>
+<category>other</category>
+<category>New</category>
+</item>
+<item>
+<title>Spoke — 10,000 Minecraft Player War: END vs NETHER</title>
+<link>https://chartslist.com</link>
+<guid isPermaLink="true">https://chartslist.com</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. 6.38M in 47 hours (~137K/hr on PlayerSells), 69 countries on ChartsList, comment leader on Channellytics. Engagement: 6.38M views (verified). Score: virality 5/5 + growth 5/5 + sentiment 4/5 = 14/15.</description>
+<category>youtube</category>
+<category>other</category>
+<category>New</category>
+</item>
+<item>
+<title>Masoom Sharma — 60 Lakh (Official Video) | Masoom Sharma | Manjeet Mor, Vaishali Chaudhary | New Haryanvi Song 2026</title>
+<link>https://kworb.net/youtube/</link>
+<guid isPermaLink="true">https://kworb.net/youtube/</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. Kworb #2 music video of the last 24h at 18.89M, up from 12.64M yesterday. Engagement: 18.89M views in 24h (verified). Score: virality 5/5 + growth 5/5 + sentiment 4/5 = 14/15.</description>
+<category>youtube</category>
+<category>other</category>
+<category>New</category>
+</item>
+<item>
+<title>ShaVibe 2.0 — نورُ الحياةِ في اتِّباعِ القرآنِ 🌸 #Islam #Quran #Shorts #ShaVibe20</title>
+<link>https://shortstrends.com/</link>
+<guid isPermaLink="true">https://shortstrends.com/</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. +8.7M in 24h on ShortsTrends, #3 by daily gain at 16.4M total. Engagement: 16.4M views (verified). Score: virality 5/5 + growth 5/5 + sentiment 4/5 = 14/15.</description>
+<category>youtube</category>
+<category>other</category>
+<category>New</category>
+</item>
+<item>
+<title>Bhansali Music — Love &amp; War | Official Trailer | Sanjay Leela Bhansali | Ranbir Kapoor | Alia Bhatt | Vicky Kaushal</title>
+<link>https://www.youtube.com/watch?v=Tu2Akm0mWTM</link>
+<guid isPermaLink="true">https://www.youtube.com/watch?v=Tu2Akm0mWTM</guid>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. 121.1M on Kabo's Dec 13 snapshot, +43.8M views in 24h on WorldTopVideo — still the week's runaway #1. Engagement: 121.1M views (verified). Score: virality 5/5 + growth 5/5 + sentiment 4/5 = 14/15.</description>
+<category>youtube</category>
+<category>culture</category>
+<category>New</category>
+</item>
+<item>
+<title>Universal Pictures — How To Train Your Dragon 2 | Official Trailer</title>
+<link>https://www.youtube.com/watch?v=M34P44nuRRc</link>
+<guid isPermaLink="true">https://www.youtube.com/watch?v=M34P44nuRRc</guid>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. 16.98M at ~233K/hr on PlayerSells, +3.4M in 24h on WorldTopVideo. Engagement: 16.98M views (verified). Score: virality 5/5 + growth 4/5 + sentiment 5/5 = 14/15.</description>
+<category>youtube</category>
+<category>culture</category>
+<category>New</category>
+</item>
+<item>
+<title>AntonioVivald — Saxophone Fail Audio Trend — 41 creators, 134.3M views</title>
+<link>https://trenmo.app/tiktok-trends</link>
+<guid isPermaLink="true">https://trenmo.app/tiktok-trends</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. Escalating saxophone to comedic fail. Creators 46 to 48, views 138.9M to 169.8M since Dec 12; peaking. Virlo 130 new videos/7d. Engagement: 48 creators this week (51 the week before), 317 videos, 169.8M views (verified). Score: virality 5/5 + growth 4/5 + sentiment 4/5 = 13/15. Sound: Saxophones getting louder - Sped Up - AntonioVivald.</description>
+<category>tiktok</category>
+<category>comedy</category>
+<category>New</category>
+</item>
+<item>
+<title>˚₊‧꒰ა ʟᴀᴛʀɪᴄᴇ ໒꒱ ‧₊˚ — original sound — latrice — 247 new videos in 7 days, 123.5K total uses</title>
+<link>https://virlo.ai/tools/trending-tiktok-sounds</link>
+<guid isPermaLink="true">https://virlo.ai/tools/trending-tiktok-sounds</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. New breakout original sound at Virlo #3, nearly all 30-day uses this week. New to pool. Engagement: 247 new videos in 7 days, 279 in 30 days, 123.5K total uses — breakout; Virlo #3 original (verified). Score: virality 4/5 + growth 5/5 + sentiment 4/5 = 13/15. Sound: original sound - ˚₊‧꒰ა ʟᴀᴛʀɪᴄᴇ ໒꒱ ‧₊˚.</description>
+<category>tiktok</category>
+<category>culture</category>
+<category>New</category>
+</item>
+<item>
+<title>₊⊹ — som original — ₊⊹ — 298 new videos in 7 days, 25.3K total uses</title>
+<link>https://virlo.ai/tools/trending-tiktok-sounds</link>
+<guid isPermaLink="true">https://virlo.ai/tools/trending-tiktok-sounds</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. Now Virlo's #1 original sound: 298 to 324 new/7d, total uses 25.3K to 35.3K. Engagement: 324 new videos in 7 days, 350 in 30 days, 35.3K total uses — breakout; Virlo #1 original (verified). Score: virality 4/5 + growth 5/5 + sentiment 4/5 = 13/15. Sound: som original - ₊⊹.</description>
+<category>tiktok</category>
+<category>culture</category>
+<category>New</category>
+</item>
+<item>
+<title>Mariah Carey — All I Want For Christmas Is You — Mariah Carey — 17.1M videos, +44.1K new</title>
+<link>https://kabo.sh/tools/trending-tiktok-sounds</link>
+<guid isPermaLink="true">https://kabo.sh/tools/trending-tiktok-sounds</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. Kabo #1, accelerating again: +96.2K to +101.9K new, 17.2M to 17.3M videos. Snapshot Dec 13 00:10 UTC. Engagement: 17.3M videos using it, +101.9K new (+0.6%) vs prior day (Kabo-reported, UNVERIFIED) (UNVERIFIED engagement). Score: virality 5/5 + growth 5/5 + sentiment 3/5 = 13/15. Sound: All I Want For Christmas Is You - Mariah Carey.</description>
+<category>tiktok</category>
+<category>culture</category>
+<category>New</category>
+</item>
+<item>
+<title>Various creators — primo shoot task buzzer beater search — popularity 53.4M</title>
+<link>https://nextbig.io/trending-on-tiktok</link>
+<guid isPermaLink="true">https://nextbig.io/trending-on-tiktok</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. Holds #1 rising search at exactly 53.4M popularity — a hold, not a new spike. Engagement: popularity 53.4M (TikTok search index), #1 rising search across TikTok (verified). Score: virality 5/5 + growth 4/5 + sentiment 4/5 = 13/15.</description>
+<category>tiktok</category>
+<category>other</category>
+<category>New</category>
+</item>
+<item>
+<title>Various creators — nyc chef subway search — +963% this week, popularity 5.4M</title>
+<link>https://nextbig.io/trending-on-tiktok</link>
+<guid isPermaLink="true">https://nextbig.io/trending-on-tiktok</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. Still +963% / 5.4M, unchanged; pairs with jacky liang subway and chinese chef new york (+155%, 6.6M). Engagement: +963% this week, popularity 5.4M (TikTok search index), food category (verified). Score: virality 4/5 + growth 5/5 + sentiment 4/5 = 13/15.</description>
+<category>tiktok</category>
+<category>food</category>
+<category>New</category>
+</item>
+<item>
+<title>Various creators — glimmer hunger games search — +78% this week, popularity 39.6M</title>
+<link>https://nextbig.io/trending-on-tiktok</link>
+<guid isPermaLink="true">https://nextbig.io/trending-on-tiktok</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. New at #4 across TikTok search. New to pool. Engagement: +78% this week, popularity 39.6M (TikTok search index), #4 rising search (verified). Score: virality 5/5 + growth 4/5 + sentiment 4/5 = 13/15.</description>
+<category>tiktok</category>
+<category>culture</category>
+<category>New</category>
+</item>
+<item>
+<title>Various creators — gta 6 cover up theory search — +376% this week, popularity 9.1M</title>
+<link>https://nextbig.io/trending-on-tiktok</link>
+<guid isPermaLink="true">https://nextbig.io/trending-on-tiktok</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. GTA 6 theory searches surging alongside Flower In A Hurricane hype edits. New to pool. Engagement: +376% this week, popularity 9.1M (TikTok search index), gaming category (verified). Score: virality 4/5 + growth 5/5 + sentiment 4/5 = 13/15.</description>
+<category>tiktok</category>
+<category>other</category>
+<category>New</category>
+</item>
+<item>
+<title>Various creators — rotten emu egg search — +634% this week, popularity 10.7M</title>
+<link>https://nextbig.io/trending-on-tiktok</link>
+<guid isPermaLink="true">https://nextbig.io/trending-on-tiktok</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. Science-category surge. New to pool. Engagement: +634% this week, popularity 10.7M (TikTok search index), science category (verified). Score: virality 4/5 + growth 5/5 + sentiment 4/5 = 13/15.</description>
+<category>tiktok</category>
+<category>other</category>
+<category>New</category>
+</item>
+<item>
+<title>Peaceful Reveries — December Magic</title>
+<link>https://virlo.ai/data/trending-songs-on-instagram</link>
+<guid isPermaLink="true">https://virlo.ai/data/trending-songs-on-instagram</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. Holds #1 vs Dec 12 by a wide margin, though the 7-day count eases 200 to 139. Engagement: 139 new Reels in 7 days, #1 of 300 sounds (Virlo Dec 13, 12:03 UTC rebuild; was 200, #1 on Dec 12) (verified). Score: virality 5/5 + growth 3/5 + sentiment 5/5 = 13/15. Sound: December Magic.</description>
+<category>instagram</category>
+<category>culture</category>
+<category>New</category>
+</item>
+<item>
+<title>Mariah Carey — All I Want for Christmas Is You</title>
+<link>https://virlo.ai/data/trending-songs-on-instagram</link>
+<guid isPermaLink="true">https://virlo.ai/data/trending-songs-on-instagram</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. Plain version enters Virlo top 15 vs Dec 12 at #10, separate from Tracygram's Magical Christmas Mix #1 Global. Engagement: 27 new Reels in 7 days, #10 of 300 sounds (Virlo Dec 13, 12:03 UTC rebuild; NEW version in top 15 vs Dec 12) (verified). Score: virality 4/5 + growth 4/5 + sentiment 5/5 = 13/15. Sound: All I Want for Christmas Is You.</description>
+<category>instagram</category>
+<category>culture</category>
+<category>New</category>
+</item>
+<item>
+<title>Rito Riba, Siddhant kaushal — Dilruba Dilnasheen</title>
+<link>https://kabo.sh/tools/trending-instagram-audio</link>
+<guid isPermaLink="true">https://kabo.sh/tools/trending-instagram-audio</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. Holds Kabo IG #1 vs Dec 12 with reported daily adds surging +90.4K to +164K (UNVERIFIED). Engagement: 5.7M total Reels, +164K new in 24h (+3.0%), top reel 7.4M views, 3.2% like rate (Kabo Dec 13 snapshot read 12:25 UTC — Kabo-reported/UNVERIFIED; was +90.4K, #1 on Dec 12) (UNVERIFIED engagement). Score: virality 5/5 + growth 5/5 + sentiment 3/5 = 13/15. Sound: Dilruba Dilnasheen.</description>
+<category>instagram</category>
+<category>culture</category>
+<category>New</category>
+</item>
+<item>
+<title>Mariah Carey — All I Want For Christmas Is You (Magical Christmas Mix)</title>
+<link>https://tracygram.com/instagram-trending-audio</link>
+<guid isPermaLink="true">https://tracygram.com/instagram-trending-audio</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. Holds Tracygram Global #1 vs Dec 12, count up 1.6M to 1.7M. Engagement: 1.7M Reels, #1 Global (Tracygram Dec 13; was 1.6M, #1 on Dec 12) (verified). Score: virality 5/5 + growth 3/5 + sentiment 5/5 = 13/15. Sound: All I Want For Christmas Is You (Magical Christmas Mix).</description>
+<category>instagram</category>
+<category>culture</category>
+<category>New</category>
+</item>
+<item>
+<title>Ignix trend tracker — virgendeguadalupe</title>
+<link>https://ignix.social/trends/instagram</link>
+<guid isPermaLink="true">https://ignix.social/trends/instagram</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. New #1 US trending topic vs Dec 12 around the Guadalupe feast. Engagement: Trending topic #1 on Instagram in the US, 4.6M posts, updated Dec 13 (Ignix; NEW vs Dec 12, Feast of Our Lady of Guadalupe Dec 12) (verified). Score: virality 4/5 + growth 4/5 + sentiment 5/5 = 13/15.</description>
+<category>instagram</category>
+<category>culture</category>
+<category>New</category>
+</item>
+<item>
+<title>Trending Soup — The Body Wallpaper</title>
+<link>https://www.trendingsoup.com/ptrends</link>
+<guid isPermaLink="true">https://www.trendingsoup.com/ptrends</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. Holds US #1 again Dec 13; The Body wave still dominates the chart. Engagement: #1 fastest-growing Pinterest search in the United States (Trending Soup, refreshed Dec 13, 2026 05:19 UTC) (verified). Score: virality 5/5 + growth 4/5 + sentiment 4/5 = 13/15.</description>
+<category>pinterest</category>
+<category>culture</category>
+<category>New</category>
+</item>
+<item>
+<title>Trending Soup — Gilla</title>
+<link>https://www.trendingsoup.com/ptrends</link>
+<guid isPermaLink="true">https://www.trendingsoup.com/ptrends</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. Jumps to US #5 Dec 13 (was #12) and holds Great Britain and Ireland #1. Engagement: #5 fastest-growing Pinterest search in the United States; #1 in Great Britain and Ireland (Trending Soup, refreshed Dec 13, 2026 05:19 UTC) (verified). Score: virality 4/5 + growth 5/5 + sentiment 4/5 = 13/15.</description>
+<category>pinterest</category>
+<category>culture</category>
+<category>New</category>
+</item>
+<item>
+<title>Trending Soup — Aqua Splash</title>
+<link>https://www.trendingsoup.com/ptrends</link>
+<guid isPermaLink="true">https://www.trendingsoup.com/ptrends</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. Jumps to US #6 Dec 13 (was #13); also Brazil #2 and Hispanic Latin America #2. Engagement: #6 fastest-growing Pinterest search in the United States; #2 in Brazil (Trending Soup, refreshed Dec 13, 2026 05:19 UTC) (verified). Score: virality 4/5 + growth 5/5 + sentiment 4/5 = 13/15.</description>
+<category>pinterest</category>
+<category>other</category>
+<category>New</category>
+</item>
+<item>
+<title>HypeToCart — Vlogmas Intro</title>
+<link>https://hypetocart.com/</link>
+<guid isPermaLink="true">https://hypetocart.com/</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. Flat at +13,400% Dec 13; Vlogmas season peak. Engagement: Pinterest +13,400%; YouTube +100% (HypeToCart, updated Dec 13, 2026; data for week ending Dec 13, 2026) (verified). Score: virality 5/5 + growth 4/5 + sentiment 4/5 = 13/15.</description>
+<category>pinterest</category>
+<category>culture</category>
+<category>New</category>
+</item>
+<item>
+<title>Cheema Y — Luxury (Official Video) Cheema Y | Gur Sidhu | Punjabi Song 2026</title>
+<link>https://kworb.net/youtube/</link>
+<guid isPermaLink="true">https://kworb.net/youtube/</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. Up 14 places on Kworb to 3.62M views/day; 4.2M total and #12 worldwide on WorldTopVideo. Engagement: 3.62M views in 24h (verified). Score: virality 4/5 + growth 5/5 + sentiment 4/5 = 13/15.</description>
+<category>youtube</category>
+<category>other</category>
+<category>New</category>
+</item>
+<item>
+<title>Cadel and Mia — This is hard to watch… 😭😫 ib: @IsabellaandRay</title>
+<link>https://www.youtube.com/watch?v=fUyq4PEvpWs</link>
+<guid isPermaLink="true">https://www.youtube.com/watch?v=fUyq4PEvpWs</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. NEW at 15.6M on ChartsList Shorts. Engagement: 15.6M views (verified). Score: virality 5/5 + growth 4/5 + sentiment 4/5 = 13/15.</description>
+<category>youtube</category>
+<category>comedy</category>
+<category>New</category>
+</item>
+<item>
+<title>Molly — خربت بيت العروس في دبي!</title>
+<link>https://www.youtube.com/watch?v=ngNFEGpPjAc</link>
+<guid isPermaLink="true">https://www.youtube.com/watch?v=ngNFEGpPjAc</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. Dubai wedding Short at 16M, #26 on ChartsList Shorts (separate upload from yesterday's Molly xoee item). Engagement: 16M views (verified). Score: virality 5/5 + growth 4/5 + sentiment 4/5 = 13/15.</description>
+<category>youtube</category>
+<category>comedy</category>
+<category>New</category>
+</item>
+<item>
+<title>MoreSidemen — SIDEMEN AMONG US CHAOS VOTING</title>
+<link>https://www.youtube.com/watch?v=9PbHCVmw7nE</link>
+<guid isPermaLink="true">https://www.youtube.com/watch?v=9PbHCVmw7nE</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. 1.92M in 20 hours (~96K/hr on PlayerSells). Engagement: 1.92M views (verified). Score: virality 4/5 + growth 5/5 + sentiment 4/5 = 13/15.</description>
+<category>youtube</category>
+<category>comedy</category>
+<category>New</category>
+</item>
+<item>
+<title>Any Austin — Is GTA6's Airport Realistic?</title>
+<link>https://playersells.com/tools/youtube-trends?region=US</link>
+<guid isPermaLink="true">https://playersells.com/tools/youtube-trends?region=US</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. 1.68M in 22 hours (~75K/hr on PlayerSells) — GTA 6 analysis lane. Engagement: 1.68M views (verified). Score: virality 4/5 + growth 5/5 + sentiment 4/5 = 13/15.</description>
+<category>youtube</category>
+<category>other</category>
+<category>New</category>
+</item>
+<item>
+<title>Pinterest Business Community — Happy Hanukkah</title>
+<link>http://community.pinterest.biz/t/the-pbc-weekly-trends-december-11-2026/54496</link>
+<guid isPermaLink="true">http://community.pinterest.biz/t/the-pbc-weekly-trends-december-11-2026/54496</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. PBC Dec 11 report; Hanukkah greeting search surging into the holiday. Engagement: +2,500% (Pinterest Business Community weekly trends report, Dec 11, 2026) (verified). Score: virality 4/5 + growth 5/5 + sentiment 4/5 = 13/15.</description>
+<category>pinterest</category>
+<category>other</category>
+<category>New</category>
+</item>
+<item>
+<title>SquikyJam — 🚦 Road Safety for Kids! Wait for the Green Light 🚸</title>
+<link>https://www.youtube.com/watch?v=OGDdSMRYVT8</link>
+<guid isPermaLink="true">https://www.youtube.com/watch?v=OGDdSMRYVT8</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. Up from 32M to 41.2M, #2 on ChartsList Shorts; +9.2M in 24h on ShortsTrends. Engagement: 41.2M views (verified). Score: virality 5/5 + growth 4/5 + sentiment 4/5 = 13/15.</description>
+<category>youtube</category>
+<category>other</category>
+<category>New</category>
+</item>
+<item>
+<title>Star Wars — Knights of the Old Republic Remake™ | Announcement Trailer</title>
+<link>https://www.youtube.com/watch?v=NmhPnuzCcqk</link>
+<guid isPermaLink="true">https://www.youtube.com/watch?v=NmhPnuzCcqk</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. 2.45M (~40K/hr on PlayerSells), +771K in 24h on WorldTopVideo. Engagement: 2.45M views (verified). Score: virality 4/5 + growth 4/5 + sentiment 5/5 = 13/15.</description>
+<category>youtube</category>
+<category>culture</category>
+<category>New</category>
+</item>
+<item>
+<title>Warhammer 40,000 — Astartes II Final Trailer | Warhammer+</title>
+<link>https://www.youtube.com/watch?v=AEGP8Vi6_k4</link>
+<guid isPermaLink="true">https://www.youtube.com/watch?v=AEGP8Vi6_k4</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. 2.75M in 46 hours (~60K/hr on PlayerSells), +1.8M in 24h on WorldTopVideo. Engagement: 2.75M views (verified). Score: virality 4/5 + growth 5/5 + sentiment 4/5 = 13/15.</description>
+<category>youtube</category>
+<category>culture</category>
+<category>New</category>
+</item>
+<item>
+<title>Fuerza Regida - Topic — Suzuki</title>
+<link>https://www.youtube.com/watch?v=cIXnslm1D9Y</link>
+<guid isPermaLink="true">https://www.youtube.com/watch?v=cIXnslm1D9Y</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. 1.95M in 40 hours, #1 in Mexico and Colombia on Kworb, #7 on PlayerSells' US chart. Engagement: 1.95M views (verified). Score: virality 4/5 + growth 5/5 + sentiment 4/5 = 13/15.</description>
+<category>youtube</category>
+<category>other</category>
+<category>New</category>
+</item>
+<item>
+<title>Mariah Carey — Mariah Carey - All I Want for Christmas Is You (Make My Wish Come True Edition)</title>
+<link>https://kworb.net/youtube/</link>
+<guid isPermaLink="true">https://kworb.net/youtube/</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. Christmas evergreen up to 4.36M views/day. Engagement: 4.36M views in 24h (verified). Score: virality 4/5 + growth 4/5 + sentiment 5/5 = 13/15.</description>
+<category>youtube</category>
+<category>culture</category>
+<category>New</category>
+</item>
+<item>
+<title>BullyJuice — My son wanted to kick field-goals but his 3 year old foot wasn’t strong enough for the big kid field</title>
+<link>https://www.youtube.com/watch?v=A70jyPG9yhE</link>
+<guid isPermaLink="true">https://www.youtube.com/watch?v=A70jyPG9yhE</guid>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. Wholesome dad-and-toddler Short up to 34.7M, #4 on ChartsList Shorts. Engagement: 34.7M views (verified). Score: virality 5/5 + growth 3/5 + sentiment 5/5 = 13/15.</description>
+<category>youtube</category>
+<category>comedy</category>
+<category>New</category>
+</item>
+<item>
+<title>Double Trouble Squad — Christmas is coming 🎄🎅</title>
+<link>https://chartslist.com/youtube/shorts/</link>
+<guid isPermaLink="true">https://chartslist.com/youtube/shorts/</guid>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. Christmas Short up from 27.6M to 30.1M on ChartsList Shorts. Engagement: 30.1M views (verified). Score: virality 5/5 + growth 3/5 + sentiment 5/5 = 13/15.</description>
+<category>youtube</category>
+<category>comedy</category>
+<category>New</category>
+</item>
+<item>
+<title>Prank Sibs — I Must Fall Asleep Before My Sister 😳😴</title>
+<link>https://www.youtube.com/watch?v=6EjC3OYwSKM</link>
+<guid isPermaLink="true">https://www.youtube.com/watch?v=6EjC3OYwSKM</guid>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. 13.2M Short, #11 on Kabo — Prank Sibs hold two of the top 15. Engagement: 13.2M views (verified). Score: virality 5/5 + growth 4/5 + sentiment 4/5 = 13/15.</description>
+<category>youtube</category>
+<category>comedy</category>
+<category>New</category>
+</item>
+<item>
+<title>Paramount Pictures — Sonic the Hedgehog 4 | Official Trailer (2027 movie)</title>
+<link>https://www.youtube.com/watch?v=lbnbHkpQRPw</link>
+<guid isPermaLink="true">https://www.youtube.com/watch?v=lbnbHkpQRPw</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<description>New today. 17.72M across 64 countries on ChartsList. Engagement: 17.72M views (verified). Score: virality 5/5 + growth 3/5 + sentiment 5/5 = 13/15.</description>
+<category>youtube</category>
+<category>culture</category>
+<category>New</category>
+</item>
+<item>
+<title>Justice, Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard — Flower In A Hurricane</title>
+<link>https://virlo.ai/data/trending-songs-on-instagram</link>
+<guid isPermaLink="true">https://virlo.ai/data/trending-songs-on-instagram</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description>Signal — still trending, day 10 since first seen. Eases #2 to #3 vs Dec 12 as VOGUE passes it; #9 Tracygram Global at 639K Reels. Engagement: 47 new Reels in 7 days, #3 of 300 sounds (Virlo Dec 13, 12:03 UTC rebuild; was 54, #2 on Dec 12) (verified). Score: virality 5/5 + growth 3/5 + sentiment 4/5 = 12/15. Sound: Flower In A Hurricane.</description>
+<category>instagram</category>
+<category>culture</category>
+<category>Signal</category>
+</item>
+<item>
+<title>Udit Narayan, Kavita Krishnamurthy — Achchi Lagti Ho</title>
+<link>https://kabo.sh/tools/trending-instagram-audio</link>
+<guid isPermaLink="true">https://kabo.sh/tools/trending-instagram-audio</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description>Signal — still trending, day 9 since first seen. Climbs #3 to #2 on Kabo vs Dec 12, reported adds more than doubling (UNVERIFIED). Engagement: 5.2M total Reels, +38.3K new in 24h (+0.7%), top reel 1.3M views, 3.7% like rate (Kabo Dec 13 — Kabo-reported/UNVERIFIED; was +17.4K, #3 on Dec 12) (UNVERIFIED engagement). Score: virality 4/5 + growth 5/5 + sentiment 3/5 = 12/15. Sound: Achchi Lagti Ho.</description>
+<category>instagram</category>
+<category>culture</category>
+<category>Signal</category>
+</item>
     <item>
-      <title>Brawl Stars — Ruby and Rey Love Story! (Brawl Stars Animation)</title>
-      <link>https://www.youtube.com/watch?v=BQmJMrhHOK0</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=BQmJMrhHOK0</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Explosive new upload: 9.32M views in 9 hours (~1.07M/hr on PlayerSells), Kabo's #1 new video of the last 24h. Engagement: 9.32M views (verified). Score: virality 5/5 + growth 5/5 + sentiment 5/5 = 15/15.</description>
-      <category>youtube</category>
-      <category>culture</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>Universal Pictures — How To Train Your Dragon 2 | Official Trailer</title>
-      <link>https://www.youtube.com/watch?v=M34P44nuRRc</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=M34P44nuRRc</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Jumped from 7.43M to 12.48M (~256K/hr), trending in 55 countries. Engagement: 12.48M views (verified). Score: virality 5/5 + growth 5/5 + sentiment 5/5 = 15/15.</description>
-      <category>youtube</category>
-      <category>culture</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>andrew — You Are Super Cute Audio — 48 creators, 3.3M views</title>
-      <link>https://trenmo.app/tiktok-trends</link>
-      <guid isPermaLink="true">https://trenmo.app/tiktok-trends</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Upbeat original audio showcasing pets, art, toys and funny characters with enthusiastic praise. Breakout day: creators 48 to 89 and views 3.3M to 6.3M since Dec 11. Engagement: 89 creators this week (5 the week before), 104 videos, 6.3M views (verified). Score: virality 4/5 + growth 5/5 + sentiment 5/5 = 14/15. Sound: original sound - andrew.</description>
-      <category>tiktok</category>
-      <category>comedy</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>Various creators — primo shoot task buzzer beater search — popularity 53.4M</title>
-      <link>https://nextbig.io/trending-on-tiktok</link>
-      <guid isPermaLink="true">https://nextbig.io/trending-on-tiktok</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. TikTok's #1 rising search today is 'primo shoot task buzzer beater' at 53.4M popularity, replacing Dec 11's 'porsche panamera spoiler'. New to the pool. Engagement: popularity 53.4M (TikTok search index), #1 rising search across TikTok (verified). Score: virality 5/5 + growth 5/5 + sentiment 4/5 = 14/15.</description>
-      <category>tiktok</category>
-      <category>other</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>Various creators — jacky liang subway search — +490% this week, popularity 42.7M</title>
-      <link>https://nextbig.io/trending-on-tiktok</link>
-      <guid isPermaLink="true">https://nextbig.io/trending-on-tiktok</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. 'jacky liang subway' is TikTok's #2 rising search, up 490% this week. New to the pool. Engagement: +490% this week, popularity 42.7M (TikTok search index), #2 rising search (verified). Score: virality 5/5 + growth 5/5 + sentiment 4/5 = 14/15.</description>
-      <category>tiktok</category>
-      <category>culture</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>Peaceful Reveries — December Magic</title>
+      <title>Peaceful Reveries — Hot Cocoa Swing</title>
       <link>https://virlo.ai/data/trending-songs-on-instagram</link>
-      <guid isPermaLink="true">https://virlo.ai/data/trending-songs-on-instagram</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Holds #1 by a wide margin vs Dec 11, though the rebuild count eases 235 to 200. Engagement: 200 new Reels in 7 days, #1 of 300 sounds (Virlo Dec 12, 12:03 UTC rebuild; was 235, #1 on Dec 11) (verified). Score: virality 5/5 + growth 4/5 + sentiment 5/5 = 14/15. Sound: December Magic.</description>
+      <guid isPermaLink="true">https://virlo.ai/data/trending-songs-on-instagram#hot-cocoa-swing</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <description>New today. Trend-page scrub Top 10 — Dec 13 (Virlo + Kabo scrub, 10 Top 10 titles this run), from Virlo's Instagram trends pages and Kabo's IG audio board. New name straight into Virlo's top 15 at #6 with 30 new Reels in 7 days, second Peaceful Reveries sound in the top 6. Engagement: 30 new Reels/7d (Virlo songs #6, Dec 13, 12:03 UTC rebuild) (verified). Score: virality 3/5 + growth 4/5 + sentiment 5/5 = 12/15. Sound: Hot Cocoa Swing.</description>
       <category>instagram</category>
       <category>culture</category>
       <category>New</category>
+      <category>Trend-scrub Top 10</category>
     </item>
     <item>
-      <title>Virlo trend tracker — Panem today Panem tomorrow Panem forever</title>
-      <link>https://virlo.ai/trending/memes</link>
-      <guid isPermaLink="true">https://virlo.ai/trending/memes</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Jumps 280 to 355 creators vs Dec 11, the biggest meme-format count today. Engagement: 355 creators this week, #2, new TikTok/IG meme format (Virlo memes Dec 12, 16:13 UTC; 280 creators, #2 on Dec 11) (verified). Score: virality 5/5 + growth 5/5 + sentiment 4/5 = 14/15.</description>
-      <category>instagram</category>
-      <category>comedy</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>Power Star Pawan Singh — मोर करेजा हो | Power Star #Pawan Singh | Mor Kareja Ho | Ft. Priya Raghuwanshi | New Bhojpuri Song</title>
-      <link>https://kworb.net/youtube/</link>
-      <guid isPermaLink="true">https://kworb.net/youtube/</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Kworb's #1 music video of the last 24h at 14.22M, up 139 places. Engagement: 14.22M views in 24h (verified). Score: virality 5/5 + growth 5/5 + sentiment 4/5 = 14/15.</description>
-      <category>youtube</category>
-      <category>other</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>Molly xoee — البنت خربت العرس في دبي!</title>
-      <link>https://www.youtube.com/watch?v=9hx9-XLDEE0</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=9hx9-XLDEE0</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. ChartsList's #1 trending Short worldwide, NEW today at 44.7M views. Engagement: 44.7M views (verified). Score: virality 5/5 + growth 5/5 + sentiment 4/5 = 14/15.</description>
-      <category>youtube</category>
-      <category>comedy</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>SquikyJam — 🚦 Road Safety for Kids! Wait for the Green Light 🚸</title>
-      <link>https://www.youtube.com/watch?v=OGDdSMRYVT8</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=OGDdSMRYVT8</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Kids road-safety Short NEW at #3 on ChartsList Shorts with 32M views; also top-3 on ShortsTrends. Engagement: 32M views (verified). Score: virality 5/5 + growth 5/5 + sentiment 4/5 = 14/15.</description>
-      <category>youtube</category>
-      <category>other</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>IGN — The Witcher 4 - Official Story Trailer | The Game Awards 2026</title>
-      <link>https://www.youtube.com/watch?v=-98iY1V__Dk</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=-98iY1V__Dk</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Nearly doubled from 3.3M to 6.42M, trending in 62 countries and #1 in Canada. Engagement: 6.42M views (verified). Score: virality 5/5 + growth 4/5 + sentiment 5/5 = 14/15.</description>
-      <category>youtube</category>
-      <category>culture</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>Spoke — 10,000 Minecraft Player War: END vs NETHER</title>
-      <link>https://chartslist.com</link>
-      <guid isPermaLink="true">https://chartslist.com</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. 4.32M in 23 hours, #1 worldwide on ChartsList by reach (76 countries) and the day's comment leader. Engagement: 4.32M views (verified). Score: virality 5/5 + growth 5/5 + sentiment 4/5 = 14/15.</description>
-      <category>youtube</category>
-      <category>other</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>GiddyUp — Comment “HIKE” if you need one 😍 #christmasgift #dadhack #family #hikingadventures</title>
-      <link>https://chartslist.com/youtube/shorts/</link>
-      <guid isPermaLink="true">https://chartslist.com/youtube/shorts/</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Comment-bait Christmas gift Short NEW at 24.1M on ChartsList. Engagement: 24.1M views (verified). Score: virality 5/5 + growth 5/5 + sentiment 4/5 = 14/15.</description>
-      <category>youtube</category>
-      <category>other</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>Bouncy Beats — Good Habits Song with Lily &amp; Eric | Bouncy Beats Nursery Rhymes</title>
-      <link>https://chartslist.com/youtube/shorts/</link>
-      <guid isPermaLink="true">https://chartslist.com/youtube/shorts/</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Nursery-rhyme Short NEW at 23.4M — kids content dominates Shorts. Engagement: 23.4M views (verified). Score: virality 5/5 + growth 5/5 + sentiment 4/5 = 14/15.</description>
-      <category>youtube</category>
-      <category>other</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>Bhansali Music — Love &amp; War | Official Trailer | Sanjay Leela Bhansali | Ranbir Kapoor | Alia Bhatt | Vicky Kaushal</title>
-      <link>https://www.youtube.com/watch?v=Tu2Akm0mWTM</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=Tu2Akm0mWTM</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Up from 65.42M to 88.1M on Kabo's Dec 12 snapshot, still #1 of the week by a wide margin. Engagement: 88.1M views (verified). Score: virality 5/5 + growth 5/5 + sentiment 4/5 = 14/15.</description>
-      <category>youtube</category>
-      <category>culture</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>BullyJuice — My son wanted to kick field-goals but his 3 year old foot wasn’t strong enough for the big kid field</title>
-      <link>https://www.youtube.com/watch?v=A70jyPG9yhE</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=A70jyPG9yhE</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Wholesome dad-and-toddler Short at 31.1M, up 2 places on ChartsList Shorts. Engagement: 31.1M views (verified). Score: virality 5/5 + growth 4/5 + sentiment 5/5 = 14/15.</description>
-      <category>youtube</category>
-      <category>comedy</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>Double Trouble Squad — Christmas is coming 🎄🎅</title>
-      <link>https://chartslist.com/youtube/shorts/</link>
-      <guid isPermaLink="true">https://chartslist.com/youtube/shorts/</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Christmas Short at 27.6M, up 19 places on ChartsList Shorts. Engagement: 27.6M views (verified). Score: virality 5/5 + growth 4/5 + sentiment 5/5 = 14/15.</description>
-      <category>youtube</category>
-      <category>comedy</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>Paramount Pictures — Sonic the Hedgehog 4 | Official Trailer (2027 movie)</title>
-      <link>https://www.youtube.com/watch?v=lbnbHkpQRPw</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=lbnbHkpQRPw</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. 16.39M across 69 countries on ChartsList, #2 worldwide by reach. Engagement: 16.39M views (verified). Score: virality 5/5 + growth 4/5 + sentiment 5/5 = 14/15.</description>
-      <category>youtube</category>
-      <category>culture</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>AntonioVivald — Saxophone Fail Audio Trend — 41 creators, 134.3M views</title>
-      <link>https://trenmo.app/tiktok-trends</link>
-      <guid isPermaLink="true">https://trenmo.app/tiktok-trends</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Escalating saxophone builds to a comedic fail or plot twist. Creators up 41 to 46 and views 134.3M to 138.9M since Dec 11; Trenmo classes it peaking. Engagement: 46 creators this week (50 the week before), 303 videos, 138.9M views (verified). Score: virality 5/5 + growth 4/5 + sentiment 4/5 = 13/15. Sound: Saxophones getting louder - Sped Up - AntonioVivald.</description>
-      <category>tiktok</category>
-      <category>comedy</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>glckinthelouie_ — Glckinthelouie Viral Dance Trend — 107 creators, 734M views</title>
-      <link>https://trenmo.app/tiktok-trends</link>
-      <guid isPermaLink="true">https://trenmo.app/tiktok-trends</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Short high-energy dances to glckinthelouie_'s beat. Creators up 107 to 119 and views 734M to 800.6M since Dec 11. Engagement: 119 creators this week (198 the week before), 1,027 videos, 800.6M views (verified). Score: virality 5/5 + growth 4/5 + sentiment 4/5 = 13/15. Sound: original sound - glckinthelouie_.</description>
-      <category>tiktok</category>
-      <category>dance</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>Finn Askew — Music All Over Character Edits — 77 creators, 221M views</title>
-      <link>https://trenmo.app/tiktok-trends</link>
-      <guid isPermaLink="true">https://trenmo.app/tiktok-trends</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Finn Askew's 'Music All Over Her Body' for character edits and emotional tributes. Strong day: creators 77 to 97 and views 221M to 295.8M since Dec 11. Engagement: 97 creators this week (90 the week before), 837 videos, 295.8M views (verified). Score: virality 4/5 + growth 5/5 + sentiment 4/5 = 13/15. Sound: Music All Over Her Body - Finn Askew.</description>
-      <category>tiktok</category>
-      <category>culture</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>PROTZ MARC KEANU — Forget Everything Audio Trend — 115 creators, 348.6M views</title>
-      <link>https://trenmo.app/tiktok-trends</link>
-      <guid isPermaLink="true">https://trenmo.app/tiktok-trends</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Trenmo's #1 peaking trend today: high-energy rhythmic audio for fast montages, life updates and situational comedy, top clips at 12.8M, 11.7M and 9.6M views. New to the pool; Virlo has the song at 94 new videos in 7 days. Engagement: 115 creators this week (142 the week before), 444 videos, 348.6M views (verified). Score: virality 5/5 + growth 4/5 + sentiment 4/5 = 13/15. Sound: forget everything - PROTZ MARC KEANU.</description>
-      <category>tiktok</category>
-      <category>culture</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>PAREM TEMİZLİK HİZMETLERİ — Parem Temizlik Viral Audio Vibe — 48 creators, 27.9M views</title>
-      <link>https://trenmo.app/tiktok-trends</link>
-      <guid isPermaLink="true">https://trenmo.app/tiktok-trends</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Original trending audio behind celebrity edits, product displays, personal moments and action clips. Peaking on Trenmo with creators nearly 4x last week; new to the pool. Engagement: 48 creators this week (13 the week before), 107 videos, 27.9M views (verified). Score: virality 4/5 + growth 5/5 + sentiment 4/5 = 13/15. Sound: orijinal ses - PAREM TEMİZLİK HİZMETLERİ.</description>
-      <category>tiktok</category>
-      <category>culture</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>effendi — golden — effendi — 349 new videos in 7 days, breakout, Virlo #1</title>
-      <link>https://virlo.ai/tools/trending-tiktok-sounds</link>
-      <guid isPermaLink="true">https://virlo.ai/tools/trending-tiktok-sounds</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. effendi's 'golden' holds Virlo's #1 song slot but eased from 349 to 331 new videos in 7 days since Dec 11; nearly all 30-day uses still landed this week. Engagement: 331 new videos in 7 days, 408 in 30 days — breakout; Virlo's #1 song this week (verified). Score: virality 5/5 + growth 4/5 + sentiment 4/5 = 13/15. Sound: golden - effendi.</description>
-      <category>tiktok</category>
-      <category>culture</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>femme.and.fury — original sound — femme.and.fury — 296 new videos in 7 days, 22.7K total uses</title>
-      <link>https://virlo.ai/tools/trending-tiktok-sounds</link>
-      <guid isPermaLink="true">https://virlo.ai/tools/trending-tiktok-sounds</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Virlo's #1 original sound and top breakout: up from 296 to 382 new videos in 7 days since Dec 11, total uses 22.7K to 23.6K. Engagement: 382 new videos in 7 days, 395 in 30 days, 23.6K total uses — breakout (verified). Score: virality 4/5 + growth 5/5 + sentiment 4/5 = 13/15. Sound: original sound - femme.and.fury.</description>
-      <category>tiktok</category>
-      <category>culture</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>₊⊹ — som original — ₊⊹ — 298 new videos in 7 days, 25.3K total uses</title>
-      <link>https://virlo.ai/tools/trending-tiktok-sounds</link>
-      <guid isPermaLink="true">https://virlo.ai/tools/trending-tiktok-sounds</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Virlo's #2 original sound and a breakout, with nearly all 30-day uses this week. New to the pool; drkpaint dropped out of Virlo's top original sounds. Engagement: 298 new videos in 7 days, 316 in 30 days, 25.3K total uses — breakout (verified). Score: virality 4/5 + growth 5/5 + sentiment 4/5 = 13/15. Sound: som original - ₊⊹.</description>
-      <category>tiktok</category>
-      <category>culture</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>ᯓ 𝐉ᴇᴏ𝐍 𝐌ᴜɴɪ𝐀-🕷️ — Teri Shoshon mein — 204 new videos in 7 days, 174.2K total uses</title>
-      <link>https://virlo.ai/tools/trending-tiktok-sounds</link>
-      <guid isPermaLink="true">https://virlo.ai/tools/trending-tiktok-sounds</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Breakout sound at Virlo original-sounds #4 and #9 in Revid's 30-day reuse index. New to the pool. Engagement: 204 new videos in 7 days, 216 in 30 days, 174.2K total uses — breakout (verified). Score: virality 4/5 + growth 5/5 + sentiment 4/5 = 13/15. Sound: Teri Shoshon mein - ᯓ 𝐉ᴇᴏ𝐍 𝐌ᴜɴɪ𝐀-🕷️.</description>
-      <category>tiktok</category>
-      <category>culture</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>Mariah Carey — All I Want For Christmas Is You — Mariah Carey — 17.1M videos, +44.1K new</title>
-      <link>https://kabo.sh/tools/trending-tiktok-sounds</link>
-      <guid isPermaLink="true">https://kabo.sh/tools/trending-tiktok-sounds</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Kabo's #1 TikTok sound with a huge acceleration: +96.2K new vs +44.1K on Dec 11, 17.1M to 17.2M videos. Kabo snapshot Dec 12 00:10 UTC, reported/unverified. Engagement: 17.2M videos using it, +96.2K new (+0.6%) vs prior day (Kabo-reported, UNVERIFIED) (UNVERIFIED engagement). Score: virality 5/5 + growth 5/5 + sentiment 3/5 = 13/15. Sound: All I Want For Christmas Is You - Mariah Carey.</description>
-      <category>tiktok</category>
-      <category>culture</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>Various creators — foolinlove search — popularity 18.5M</title>
-      <link>https://nextbig.io/trending-on-tiktok</link>
-      <guid isPermaLink="true">https://nextbig.io/trending-on-tiktok</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. 'foolinlove' jumped from 18.5M to 28.3M popularity and is up 53% this week, now #6 across TikTok search. Engagement: +53% this week, popularity 28.3M (TikTok search index), #6 rising search across TikTok (verified). Score: virality 4/5 + growth 5/5 + sentiment 4/5 = 13/15.</description>
-      <category>tiktok</category>
-      <category>culture</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>Various creators — fortnite infinite search — +92% this week, popularity 34.7M</title>
-      <link>https://nextbig.io/trending-on-tiktok</link>
-      <guid isPermaLink="true">https://nextbig.io/trending-on-tiktok</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. 'fortnite infinite' up from 34.7M to 42.2M popularity, now #3 across TikTok; no weekly % shown today. Engagement: popularity 42.2M (TikTok search index), #3 rising search across TikTok (verified). Score: virality 5/5 + growth 4/5 + sentiment 4/5 = 13/15.</description>
-      <category>tiktok</category>
-      <category>other</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>Various creators — speed shoe brand search — +314% this week, popularity 22.4M</title>
-      <link>https://nextbig.io/trending-on-tiktok</link>
-      <guid isPermaLink="true">https://nextbig.io/trending-on-tiktok</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. 'speed shoe brand' up 314% this week in TikTok search. New to the pool. Engagement: +314% this week, popularity 22.4M (TikTok search index), #10 rising search (verified). Score: virality 4/5 + growth 5/5 + sentiment 4/5 = 13/15.</description>
-      <category>tiktok</category>
-      <category>other</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>Various creators — nyc chef subway search — +963% this week, popularity 5.4M</title>
-      <link>https://nextbig.io/trending-on-tiktok</link>
-      <guid isPermaLink="true">https://nextbig.io/trending-on-tiktok</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Fastest riser on NextBig's board today: 'nyc chef subway' up 963% this week, pairing with the jacky liang subway wave. New to the pool. Engagement: +963% this week, popularity 5.4M (TikTok search index), food category (verified). Score: virality 4/5 + growth 5/5 + sentiment 4/5 = 13/15.</description>
-      <category>tiktok</category>
-      <category>food</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>Wham! — Last Christmas — Wham! — No. 1 on US, UK and Canada TikTok charts Dec 10</title>
-      <link>https://trendingsongsnow.com/tiktok-songs-2026/</link>
-      <guid isPermaLink="true">https://trendingsongsnow.com/tiktok-songs-2026/</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Holds Dec 10 chart crowns; source page still dated Dec 10 with no Dec 12 refresh, so a hold not a new spike. Engagement: No. 1 on US, UK and Canada TikTok charts on Dec 10; No. 1 on Spotify Top 50 Global (verified). Score: virality 5/5 + growth 3/5 + sentiment 5/5 = 13/15. Sound: Last Christmas - Wham!.</description>
-      <category>tiktok</category>
-      <category>culture</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>Don Toliver — VOGUE (feat. Tame Impala &amp; FKA Twigs)</title>
+      <title>Vladimir Takinov — Christmas Joy</title>
       <link>https://virlo.ai/data/trending-songs-on-instagram</link>
-      <guid isPermaLink="true">https://virlo.ai/data/trending-songs-on-instagram</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Biggest climber in the top 15 vs Dec 11: #12 to #3, 26 to 39 new Reels. Engagement: 39 new Reels in 7 days, #3 of 300 sounds (Virlo Dec 12, 12:03 UTC rebuild; was 26, #12 on Dec 11) (verified). Score: virality 4/5 + growth 5/5 + sentiment 4/5 = 13/15. Sound: VOGUE (feat. Tame Impala &amp; FKA Twigs).</description>
+      <guid isPermaLink="true">https://virlo.ai/data/trending-songs-on-instagram#christmas-joy</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <description>New today. Trend-page scrub Top 10 — Dec 13 (Virlo + Kabo scrub, 10 Top 10 titles this run), from Virlo's Instagram trends pages and Kabo's IG audio board. New name entering Virlo's top 15 at #8 with 28 new Reels in 7 days. Engagement: 28 new Reels/7d (Virlo songs #8, Dec 13, 12:03 UTC rebuild) (verified). Score: virality 3/5 + growth 4/5 + sentiment 5/5 = 12/15. Sound: Christmas Joy.</description>
       <category>instagram</category>
       <category>culture</category>
       <category>New</category>
+      <category>Trend-scrub Top 10</category>
     </item>
     <item>
-      <title>Rito Riba, Siddhant kaushal — Dilruba Dilnasheen</title>
+      <title>Abachia — My Moon My Man</title>
+      <link>https://virlo.ai/data/trending-songs-on-instagram</link>
+      <guid isPermaLink="true">https://virlo.ai/data/trending-songs-on-instagram#my-moon-my-man</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <description>New today. Trend-page scrub Top 10 — Dec 13 (Virlo + Kabo scrub, 10 Top 10 titles this run), from Virlo's Instagram trends pages and Kabo's IG audio board. Up from Virlo's breakout table into the top 15 at #11. Engagement: 26 new Reels/7d (Virlo songs #11, Dec 13, 12:03 UTC rebuild; breakout 26 videos/7d, 43/30d) (verified). Score: virality 3/5 + growth 4/5 + sentiment 4/5 = 11/15. Sound: My Moon My Man.</description>
+      <category>instagram</category>
+      <category>culture</category>
+      <category>New</category>
+      <category>Trend-scrub Top 10</category>
+    </item>
+    <item>
+      <title>Bor-OFF — New Session</title>
+      <link>https://virlo.ai/data/trending-songs-on-instagram</link>
+      <guid isPermaLink="true">https://virlo.ai/data/trending-songs-on-instagram#new-session</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <description>New today. Trend-page scrub Top 10 — Dec 13 (Virlo + Kabo scrub, 10 Top 10 titles this run), from Virlo's Instagram trends pages and Kabo's IG audio board. New breakout sound with 15 videos in 7 days against 19 in 30 — most of its use is recent. Engagement: 15 videos/7d, 19 videos/30d (Virlo breakout, Dec 13, 12:03 UTC rebuild) (verified). Score: virality 3/5 + growth 4/5 + sentiment 4/5 = 11/15. Sound: New Session.</description>
+      <category>instagram</category>
+      <category>culture</category>
+      <category>New</category>
+      <category>Trend-scrub Top 10</category>
+    </item>
+    <item>
+      <title>Tetsuya Takeda — Shounenki</title>
+      <link>https://virlo.ai/data/trending-songs-on-instagram</link>
+      <guid isPermaLink="true">https://virlo.ai/data/trending-songs-on-instagram#shounenki</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <description>New today. Trend-page scrub Top 10 — Dec 13 (Virlo + Kabo scrub, 10 Top 10 titles this run), from Virlo's Instagram trends pages and Kabo's IG audio board. New small breakout with 11 videos in 7 days against 13 in 30. Engagement: 11 videos/7d, 13 videos/30d (Virlo breakout, Dec 13, 12:03 UTC rebuild) (verified). Score: virality 2/5 + growth 4/5 + sentiment 4/5 = 10/15. Sound: Shounenki.</description>
+      <category>instagram</category>
+      <category>culture</category>
+      <category>New</category>
+      <category>Trend-scrub Top 10</category>
+    </item>
+    <item>
+      <title>Peaceful Reveries — Little December Things</title>
+      <link>https://virlo.ai/data/trending-songs-on-instagram</link>
+      <guid isPermaLink="true">https://virlo.ai/data/trending-songs-on-instagram#little-december-things</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <description>New today. Trend-page scrub Top 10 — Dec 13 (Virlo + Kabo scrub, 10 Top 10 titles this run), from Virlo's Instagram trends pages and Kabo's IG audio board. New breakout Christmas sound with 11 videos in 7 days against 15 in 30. Engagement: 11 videos/7d, 15 videos/30d (Virlo breakout, Dec 13, 12:03 UTC rebuild) (verified). Score: virality 2/5 + growth 4/5 + sentiment 5/5 = 11/15. Sound: Little December Things.</description>
+      <category>instagram</category>
+      <category>culture</category>
+      <category>New</category>
+      <category>Trend-scrub Top 10</category>
+    </item>
+    <item>
+      <title>KAROL G, Judeline, rusowsky — BbY WOW</title>
       <link>https://kabo.sh/tools/trending-instagram-audio</link>
-      <guid isPermaLink="true">https://kabo.sh/tools/trending-instagram-audio</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Holds Kabo IG #1 vs Dec 11 with reported daily adds back up, +58.7K to +90.4K (UNVERIFIED). Engagement: 5.5M total Reels, +90.4K new in 24h (+1.7%), top reel 6.3M views, 3.5% like rate (Kabo Dec 12 snapshot read 12:25 UTC — Kabo-reported/UNVERIFIED; was +58.7K, #1 on Dec 11) (UNVERIFIED engagement). Score: virality 5/5 + growth 5/5 + sentiment 3/5 = 13/15. Sound: Dilruba Dilnasheen.</description>
-      <category>instagram</category>
-      <category>culture</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>Mariah Carey — All I Want For Christmas Is You (Magical Christmas Mix)</title>
-      <link>https://tracygram.com/instagram-trending-audio</link>
-      <guid isPermaLink="true">https://tracygram.com/instagram-trending-audio</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Holds Tracygram Global #1 vs Dec 11 in its Magical Christmas Mix version. Engagement: 1.6M Reels, #1 Global (Tracygram Dec 12; held #1 Global on Dec 11) (verified). Score: virality 5/5 + growth 3/5 + sentiment 5/5 = 13/15. Sound: All I Want For Christmas Is You (Magical Christmas Mix).</description>
-      <category>instagram</category>
-      <category>culture</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>Trending Soup — The Body Wallpaper</title>
-      <link>https://www.trendingsoup.com/ptrends</link>
-      <guid isPermaLink="true">https://www.trendingsoup.com/ptrends</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Holds US #1 again Dec 12 in the identical US top 20; The Body wave still has six variants in the chart; still charting Dec 12. Engagement: #1 fastest-growing Pinterest search in the United States (Trending Soup, refreshed Dec 12, 2026 05:17 UTC) (verified). Score: virality 5/5 + growth 4/5 + sentiment 4/5 = 13/15.</description>
-      <category>pinterest</category>
-      <category>culture</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>Trending Soup — The Body Outfits</title>
-      <link>https://www.trendingsoup.com/ptrends</link>
-      <guid isPermaLink="true">https://www.trendingsoup.com/ptrends</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Still charting Dec 12: Canada #2, showing The Body wave spreading into outfit searches north of the border. Engagement: #2 fastest-growing Pinterest search in Canada (Trending Soup, refreshed Dec 12, 2026 05:17 UTC) (verified). Score: virality 4/5 + growth 5/5 + sentiment 4/5 = 13/15.</description>
-      <category>pinterest</category>
-      <category>culture</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>Trending Soup — Elise Zakaria Aesthetic</title>
-      <link>https://www.trendingsoup.com/ptrends</link>
-      <guid isPermaLink="true">https://www.trendingsoup.com/ptrends</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Still charting Dec 12: GB&amp;I #3, another Body-cast aesthetic name; Elise variants also top Southern Europe/Italy/Spain lists. Engagement: #3 fastest-growing Pinterest search in Great Britain and Ireland (Trending Soup, refreshed Dec 12, 2026 05:17 UTC) (verified). Score: virality 4/5 + growth 5/5 + sentiment 4/5 = 13/15.</description>
-      <category>pinterest</category>
-      <category>culture</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>HypeToCart — Vlogmas Intro</title>
-      <link>https://hypetocart.com/</link>
-      <guid isPermaLink="true">https://hypetocart.com/</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Flat vs Dec 11 at +13,400% (was up from +12,600% Dec 9); same week-ending-Dec-6 data. Engagement: Pinterest +13,400% MoM; YouTube +100% (HypeToCart, updated Dec 12, 2026; data for week ending Dec 6, 2026) (verified). Score: virality 5/5 + growth 4/5 + sentiment 4/5 = 13/15.</description>
-      <category>pinterest</category>
-      <category>culture</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>PGL — PGL Major Singapore 2026 - Playoffs - Day 2</title>
-      <link>https://chartslist.com</link>
-      <guid isPermaLink="true">https://chartslist.com</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Esports playoff stream at 4.30M, trending in 52 countries. Engagement: 4.30M views (verified). Score: virality 4/5 + growth 5/5 + sentiment 4/5 = 13/15.</description>
-      <category>youtube</category>
-      <category>other</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>Sintaa — Or Bta - Sintaa (Official Music Video) | New Haryanvi Song 2026</title>
-      <link>https://kworb.net/youtube/</link>
-      <guid isPermaLink="true">https://kworb.net/youtube/</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Haryanvi wave continues: 8.01M views in 24h, up 80 places on Kworb. Engagement: 8.01M views in 24h (verified). Score: virality 4/5 + growth 5/5 + sentiment 4/5 = 13/15.</description>
-      <category>youtube</category>
-      <category>other</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>Shashwat Sachdev — Vailiyaan de Sardaar (From "Avengers: Doomsday"/Hindi Single Version/Shashwat Sachdev)</title>
-      <link>https://kworb.net/youtube/</link>
-      <guid isPermaLink="true">https://kworb.net/youtube/</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. NEW on Kworb at 4.53M views in 24h — Doomsday's Hindi single is a breakout. Engagement: 4.53M views in 24h (verified). Score: virality 4/5 + growth 5/5 + sentiment 4/5 = 13/15.</description>
-      <category>youtube</category>
-      <category>culture</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>Pinterest Business Community — Aqua Splash</title>
-      <link>http://community.pinterest.biz/t/the-pbc-weekly-trends-december-11-2026/54496</link>
-      <guid isPermaLink="true">http://community.pinterest.biz/t/the-pbc-weekly-trends-december-11-2026/54496</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. New PBC Dec 11 headline under 'Aqua Nostalgia — A Vintage Winter Fantasy'; same search also US #13 / Brazil #2 on Trending Soup Dec 12. Engagement: +10,000% (Pinterest Business Community weekly trends report, Dec 11, 2026; named Pantone colour of the year) (verified). Score: virality 5/5 + growth 4/5 + sentiment 4/5 = 13/15.</description>
-      <category>pinterest</category>
-      <category>other</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>Pinterest Business Community — Happy Hanukkah</title>
-      <link>http://community.pinterest.biz/t/the-pbc-weekly-trends-december-11-2026/54496</link>
-      <guid isPermaLink="true">http://community.pinterest.biz/t/the-pbc-weekly-trends-december-11-2026/54496</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. New PBC Dec 11 report; seasonal Hanukkah greeting search surging. Engagement: +2,500% (Pinterest Business Community weekly trends report, Dec 11, 2026) (verified). Score: virality 4/5 + growth 5/5 + sentiment 4/5 = 13/15.</description>
-      <category>pinterest</category>
-      <category>other</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>GothamChess — New Gotham Chess Bot (It's Terrifying)</title>
-      <link>https://www.youtube.com/watch?v=Y2WtSyRuR7o</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=Y2WtSyRuR7o</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. 4.54M in 22 hours (~205K/hr), trending in 58 countries — chess wave continues. Engagement: 4.54M views (verified). Score: virality 4/5 + growth 5/5 + sentiment 4/5 = 13/15.</description>
-      <category>youtube</category>
-      <category>other</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>timeory — Avengers: Doomsday – Sentry vs Doom Fight Scene | Doomsday Trailer</title>
-      <link>https://www.youtube.com/watch?v=peU23nKPHG0</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=peU23nKPHG0</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Fan-cut Doomsday scene at 2.85M in 27 hours (~106K/hr), outpacing official Shorts. Engagement: 2.85M views (verified). Score: virality 4/5 + growth 5/5 + sentiment 4/5 = 13/15.</description>
-      <category>youtube</category>
-      <category>culture</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>Star Wars — Knights of the Old Republic Remake™ | Announcement Trailer</title>
-      <link>https://www.youtube.com/watch?v=NmhPnuzCcqk</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=NmhPnuzCcqk</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Up from 1.10M to 1.98M, top-5 on PlayerSells' US chart. Engagement: 1.98M views (verified). Score: virality 4/5 + growth 4/5 + sentiment 5/5 = 13/15.</description>
-      <category>youtube</category>
-      <category>culture</category>
-      <category>New</category>
-    </item>
-    <item>
-      <title>Justice, Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard — Flower In A Hurricane</title>
-      <link>https://virlo.ai/data/trending-songs-on-instagram</link>
-      <guid isPermaLink="true">https://virlo.ai/data/trending-songs-on-instagram</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Signal — still trending, day 9 since first seen. Holds #2 at an identical count vs Dec 11. Engagement: 54 new Reels in 7 days, #2 of 300 sounds (Virlo Dec 12, 12:03 UTC rebuild; was 54, #2 on Dec 11) (verified). Score: virality 5/5 + growth 3/5 + sentiment 4/5 = 12/15. Sound: Flower In A Hurricane.</description>
-      <category>instagram</category>
-      <category>culture</category>
-      <category>Signal</category>
-    </item>
-    <item>
-      <title>Udit Narayan, Kavita Krishnamurthy — Achchi Lagti Ho</title>
-      <link>https://kabo.sh/tools/trending-instagram-audio</link>
-      <guid isPermaLink="true">https://kabo.sh/tools/trending-instagram-audio</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Signal — still trending, day 8 since first seen. Slips #2 to #3 on Kabo vs Dec 11 despite higher reported adds (UNVERIFIED). Engagement: 5.2M total Reels, +17.4K new in 24h (+0.3%), top reel 1.3M views, 3.8% like rate (Kabo Dec 12 — Kabo-reported/UNVERIFIED; was +9.6K, #2 on Dec 11) (UNVERIFIED engagement). Score: virality 4/5 + growth 3/5 + sentiment 3/5 = 10/15. Sound: Achchi Lagti Ho.</description>
-      <category>instagram</category>
-      <category>culture</category>
-      <category>Signal</category>
-    </item>
-      <item>
-      <title>The Weeknd — Timeless (Instrumental) [feat. Playboi Carti]</title>
-      <link>https://virlo.ai/data/trending-songs-on-instagram</link>
-      <guid isPermaLink="true">https://virlo.ai/data/trending-songs-on-instagram#timeless-instrumental-feat-playboi-carti</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Trend-page scrub Top 10 — Dec 12 (Virlo + Kabo scrub, 10 Top 10 titles this run), from Virlo's Instagram trends pages and Kabo's IG audio board. New name straight into Virlo's top 15 at #6 with 32 new Reels in 7 days. Engagement: 32 new Reels/7d (Virlo songs #6, Dec 12, 12:03 UTC rebuild) (verified). Score: virality 4/5 + growth 4/5 + sentiment 4/5 = 12/15. Sound: Timeless (Instrumental) [feat. Playboi Carti].</description>
+      <guid isPermaLink="true">https://kabo.sh/tools/trending-instagram-audio#bby-wow</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <description>New today. Trend-page scrub Top 10 — Dec 13 (Virlo + Kabo scrub, 10 Top 10 titles this run), from Virlo's Instagram trends pages and Kabo's IG audio board. Returns to Kabo's Instagram top 5 at #5 after a day out, with 1.9M Reels and +19.6K in 24 hours. Kabo-reported figures, unverified; sentiment neutral 3. Engagement: 1.9M Reels, +19.6K new in 24h (Kabo IG #5, Dec 13 snapshot, counts read 12:25 UTC) (UNVERIFIED engagement). Score: virality 4/5 + growth 4/5 + sentiment 3/5 = 11/15. Sound: BbY WOW.</description>
       <category>instagram</category>
       <category>culture</category>
       <category>New</category>
       <category>Trend-scrub Top 10</category>
     </item>
     <item>
-      <title>Virlo (format trend) — POV: you're the villain but...</title>
-      <link>https://virlo.ai/instagram-trends</link>
-      <guid isPermaLink="true">https://virlo.ai/instagram-trends#pov-you-re-the-villain-but</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Trend-page scrub Top 10 — Dec 12 (Virlo + Kabo scrub, 10 Top 10 titles this run), from Virlo's Instagram trends pages and Kabo's IG audio board. Returning format on Virlo's list of trends real Reels are copying, replacing Bicep heart flex. Engagement: Named on Virlo formats list, no count in fetched text (Dec 12; returning after dropping off Dec 11) (verified). Score: virality 3/5 + growth 4/5 + sentiment 4/5 = 11/15.</description>
-      <category>instagram</category>
-      <category>Reels format</category>
-      <category>New</category>
-      <category>Trend-scrub Top 10</category>
-    </item>
-    <item>
-      <title>M83 — Outro</title>
-      <link>https://virlo.ai/data/trending-songs-on-instagram</link>
-      <guid isPermaLink="true">https://virlo.ai/data/trending-songs-on-instagram#outro</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Trend-page scrub Top 10 — Dec 12 (Virlo + Kabo scrub, 10 Top 10 titles this run), from Virlo's Instagram trends pages and Kabo's IG audio board. New name entering Virlo's top 15 at #15 with 25 new Reels in 7 days. Engagement: 25 new Reels/7d (Virlo songs #15, Dec 12, 12:03 UTC rebuild) (verified). Score: virality 3/5 + growth 4/5 + sentiment 4/5 = 11/15. Sound: Outro.</description>
-      <category>instagram</category>
-      <category>culture</category>
-      <category>New</category>
-      <category>Trend-scrub Top 10</category>
-    </item>
-    <item>
-      <title>Auni — Twinkling Lights (Reimagined)</title>
-      <link>https://virlo.ai/data/trending-songs-on-instagram</link>
-      <guid isPermaLink="true">https://virlo.ai/data/trending-songs-on-instagram#twinkling-lights-reimagined</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Trend-page scrub Top 10 — Dec 12 (Virlo + Kabo scrub, 10 Top 10 titles this run), from Virlo's Instagram trends pages and Kabo's IG audio board. Returning Christmas sound back in Virlo's top 15 after a day out. Engagement: 25 new Reels/7d (Virlo songs #14, Dec 12, 12:03 UTC rebuild; returning after dropping out Dec 11) (verified). Score: virality 3/5 + growth 4/5 + sentiment 5/5 = 12/15. Sound: Twinkling Lights (Reimagined).</description>
-      <category>instagram</category>
-      <category>culture</category>
-      <category>New</category>
-      <category>Trend-scrub Top 10</category>
-    </item>
-    <item>
-      <title>Wham! — Last Christmas (Remastered)</title>
-      <link>https://virlo.ai/data/trending-songs-on-instagram</link>
-      <guid isPermaLink="true">https://virlo.ai/data/trending-songs-on-instagram#last-christmas-remastered</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Trend-page scrub Top 10 — Dec 12 (Virlo + Kabo scrub, 10 Top 10 titles this run), from Virlo's Instagram trends pages and Kabo's IG audio board. Remastered version enters the top 15, replacing the Instrumental version that was #15 on Dec 11. Engagement: 25 new Reels/7d (Virlo songs #13, Dec 12, 12:03 UTC rebuild) (verified). Score: virality 4/5 + growth 3/5 + sentiment 5/5 = 12/15. Sound: Last Christmas (Remastered).</description>
-      <category>instagram</category>
-      <category>culture</category>
-      <category>New</category>
-      <category>Trend-scrub Top 10</category>
-    </item>
-    <item>
-      <title>Katy Perry — Last Friday Night (T.G.I.F.)</title>
-      <link>https://virlo.ai/data/trending-songs-on-instagram</link>
-      <guid isPermaLink="true">https://virlo.ai/data/trending-songs-on-instagram#last-friday-night-t-g-i-f</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Trend-page scrub Top 10 — Dec 12 (Virlo + Kabo scrub, 10 Top 10 titles this run), from Virlo's Instagram trends pages and Kabo's IG audio board. New breakout sound with 15 videos in 7 days against 21 in 30 — most of its use is recent. Engagement: 15 videos/7d, 21 videos/30d (Virlo breakout, Dec 12, 12:03 UTC rebuild) (verified). Score: virality 3/5 + growth 4/5 + sentiment 4/5 = 11/15. Sound: Last Friday Night (T.G.I.F.).</description>
-      <category>instagram</category>
-      <category>culture</category>
-      <category>New</category>
-      <category>Trend-scrub Top 10</category>
-    </item>
-    <item>
-      <title>Nasheedio Beats — Winter Haze (LoFi • Vocals Only)</title>
-      <link>https://virlo.ai/data/trending-songs-on-instagram</link>
-      <guid isPermaLink="true">https://virlo.ai/data/trending-songs-on-instagram#winter-haze-lofi-vocals-only</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Trend-page scrub Top 10 — Dec 12 (Virlo + Kabo scrub, 10 Top 10 titles this run), from Virlo's Instagram trends pages and Kabo's IG audio board. New small breakout with 6 videos in 7 days against 9 in 30. Engagement: 6 videos/7d, 9 videos/30d (Virlo breakout, Dec 12, 12:03 UTC rebuild) (verified). Score: virality 2/5 + growth 4/5 + sentiment 4/5 = 10/15. Sound: Winter Haze (LoFi • Vocals Only).</description>
-      <category>instagram</category>
-      <category>culture</category>
-      <category>New</category>
-      <category>Trend-scrub Top 10</category>
-    </item>
-    <item>
-      <title>Hamza Malik, Zain Zohaib — Alfaaz</title>
-      <link>https://kabo.sh/tools/trending-instagram-audio</link>
-      <guid isPermaLink="true">https://kabo.sh/tools/trending-instagram-audio#alfaaz</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Trend-page scrub Top 10 — Dec 12 (Virlo + Kabo scrub, 10 Top 10 titles this run), from Virlo's Instagram trends pages and Kabo's IG audio board. New name into Kabo's Instagram top 5 at #4, with 1.7M Reels and +14.6K in 24 hours. Kabo-reported figures, unverified; sentiment neutral 3. Engagement: 1.7M Reels, +14.6K new in 24h (Kabo IG #4, Dec 12 snapshot, counts read 12:25 UTC) (UNVERIFIED engagement). Score: virality 4/5 + growth 4/5 + sentiment 3/5 = 11/15. Sound: Alfaaz.</description>
-      <category>instagram</category>
-      <category>culture</category>
-      <category>New</category>
-      <category>Trend-scrub Top 10</category>
-    </item>
-    <item>
-      <title>Filmy, Riyaazi — Seet Lehar</title>
-      <link>https://kabo.sh/tools/trending-instagram-audio</link>
-      <guid isPermaLink="true">https://kabo.sh/tools/trending-instagram-audio#seet-lehar</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Trend-page scrub Top 10 — Dec 12 (Virlo + Kabo scrub, 10 Top 10 titles this run), from Virlo's Instagram trends pages and Kabo's IG audio board. Jumps #4 to #2 on Kabo with reported daily adds nearly tripling. Kabo-reported figures, unverified; sentiment neutral 3. Engagement: 1.6M Reels, +24.2K new in 24h (Kabo IG #2, Dec 12 snapshot, counts read 12:25 UTC; was +8.4K, #4 on Dec 11) (UNVERIFIED engagement). Score: virality 4/5 + growth 5/5 + sentiment 3/5 = 12/15. Sound: Seet Lehar.</description>
-      <category>instagram</category>
-      <category>culture</category>
-      <category>New</category>
-      <category>Trend-scrub Top 10</category>
-    </item>
-    <item>
-      <title>Trend scrub — Full list appendix — Dec 12</title>
+      <title>Trend scrub — Full list appendix — Dec 13</title>
       <link>https://newengen.com/insights/instagram-trends/</link>
-      <guid isPermaLink="true">https://newengen.com/insights/instagram-trends/#full-list-appendix-dec-12</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>New today. Trend-page scrub appendix — Dec 12. The full list of actual trends found on Instagram trend-reporting pages, listed here at the bottom for reference, not individually ranked or itemized as feed trends. Go to color candy game — partner candy-guessing game (Virlo #5 Reels trend, 5 Reels, 13 creators this week, Nov 30); How dudes act after putting on a skull cap — instant-persona bit (Virlo, Nov 29); Closing the door prank — fake door-slam run-through (Virlo, Nov 29); While they're out partying btw — rhythmic-breathing callout, 7 Reels, 162 creators this week (was 169 on Nov 29) (Virlo, Nov 30); POV: you're the villain but... — villain-monologue lip-sync (Virlo, Nov 29); Sleigh Ride — The Ronettes, new #13 on Tracygram Nov 29, 195,963 Reels on day 1 (Tracygram; the Top 15 widget failed to load a 28th straight day on Nov 30, so this is carried from the Nov 29 morning read); Christmas (Baby Please Come Home) — Darlene Love, new #15 on Tracygram Nov 29, 186,559 Reels on day 1 (Tracygram; Top 15 widget failed again Nov 30, carried from the Nov 29 morning read); Pretty Little Liars -A messages — anonymous texter calls you out (Virlo Reels #1 content trend, 32 creators, 8 on IG); All I Want For Christmas Is You — Mariah Carey climbs to Virlo #9, 31 new Reels in 7 days (was #10, 27 on Nov 29) (already in the feed as the day-10 Signal); Think I'm going dumb — ACE aqugounk, Virlo #5, 42 new Reels in 7 days (was #7, 44 on Nov 29); Flower In A Hurricane — GTA 6 anthem, Virlo #1 sound, 101 new Reels in 7 days (was 137 on Nov 29) (Virlo, Nov 30, 12:03 UTC rebuild); Tracygram Global #3, 503K Reels; GTA 6 (Grand Theft Auto Six Song) — AURIX232, Virlo #3, 61 new Reels in 7 days (was 88 on Nov 29); Dilruba Dilnasheen — Kabo #1, 4.1M Reels, +195.3K in 24h (+5.0%), top Reel 6.8M views (Kabo snapshot Nov 30, 06:25 UTC); Virlo #2, 82 new Reels in 7 days (was 95); Tracygram India #1, 3.7M Reels; Grand Theft Auto: San Andreas (Official Theme Song) — Michael Hunter, Virlo #4, 50 new Reels in 7 days (was 65); Vice City — Neon Dust, Virlo #6, 39 new Reels in 7 days (was 62); Body Language — Just4U, Virlo #7, 37 new Reels in 7 days (was 45); Crazy For You — Lana Del Rey, Virlo #8, 33 new Reels in 7 days (was 42); breakout: 33 of 53 uses in 30 days; Blood In Your Eyes (from GTAVI: The Album) — Tove Lo, dropped out of Virlo top 15 in the Nov 30 rebuild (was #9, 30 new Reels); Evergreen — Richy Mitch &amp;amp; the Coal Miners, dropped out of Virlo top 15 in the Nov 30 rebuild (was #12, 27 new Reels); NON MI INNAMORERÓ (Brazilian Remix) — Pucho, Gordinho Bolado, Mia, Cristy, dropped out of Virlo top 15 in the Nov 30 rebuild (was #11, 27 new Reels); Housewife — Tate McRae, dropped out of Virlo top 15 in the Nov 30 rebuild (was #14, 26 new Reels); Tracygram #4 global on Nov 29, 438K Reels; Runaway (feat. Pusha T) — Kanye West, back in Virlo top 15 at #13, 28 new Reels in 7 days (Nov 30, 12:03 UTC rebuild); Starting From Zero (feat. Michael McDonald) [From GTAVI: Original Score] — Justice, breakout: 15 of 22 uses in the last 7 days (was 16 of 19); Ignix #8, 8K Reels (Nov 30); Yellow — Coldplay, breakout: 19 of 25 uses in the last 7 days (Virlo); Ignix #7, 60K Reels (Nov 30); Hollaback Girl — Gwen Stefani, breakout: 15 of 21 uses in the last 7 days (was 16 of 21); LOS VOLTAJE (Super Slowed) — Sayfalse, Yb Wasg'ood, Ariis, no longer on Virlo's breakout list in the Nov 30 rebuild (was 11 of 14 uses in the last 7 days); Meow Meow (From "Kanthaswamy") — Devi Sri Prasad, Vikram, Priya Hemesh, Viveka, breakout: 10 of 13 uses in the last 7 days (was 7 of 10); Go Easy (from GTAVI: The Album) — Dua Lipa, breakout: 15 of 24 uses in the last 7 days (was 13 of 21); Ignix #3, 28K Reels, biggest climber +7 (Nov 30); Hawaiian Roller Coaster Ride — Mark Keali'i Ho'omalu, Kamehameha Schools Children's Chorus, no longer on Virlo's breakout list in the Nov 30 rebuild (was 12 of 21 uses in the last 7 days); Achchi Lagti Ho — Udit Narayan, Kavita Krishnamurthy, Kabo #2: 5M Reels, +26.2K in 24h, top Reel 2.4M views (Kabo snapshot Nov 30, 06:25 UTC); BbY WOW — KAROL G, Judeline, rusowsky, Kabo #4: 1.7M Reels, +17.1K in 24h, top Reel 953.1K views; Tracygram #1 global, 1.7M Reels; Barsaat — Banjaare, Roni, Kabo #5: 1.6M Reels, +13.2K in 24h, top Reel 1.5M views; Alfaaz — Hamza Malik, Zain Zohaib, Kabo #3: 1.5M Reels, +18.4K in 24h, top Reel 1M views; Tracygram India #3, 1.5M Reels; Last Thing You Need (from GTAVI: The Album) — Morgan Wallen, Tracygram #11, 20,111 Reels, +201/day (Nov 29); Rockin' Around The Christmas Tree — Brenda Lee, Tracygram global #5, 1.9M Reels (Nov 30); Guzarish — Satinder Sartaaj, Tracygram India #2, 5.6M Reels (Nov 30); Choosin' Texas — Ella Langley, flagged "Rising fast" on Tracygram Global (Nov 30); was #10 global, 183K Reels on Nov 29; Sean O'Pry snapping fingers meme — Virlo reels #2, 30 creators, TikTok-led (0 on IG); Slowed Acoustic 'The Night We Met' — Virlo reels #3, 150 creators, TikTok-led (0 on IG); Wizard Cat at Keyboard — Virlo reels #4, 27 creators, TikTok-led; Teaching him new habits — Virlo reels #5, 21 creators, TikTok-led; Sheldon Lee Cooper You Dog — Virlo reels #6, 6 creators, TikTok-led; Who's That? soft launch — man repeating "Wait hold on, who's that?", 283 TikTok creators this week, not yet on Reels (Virlo); Teacher don't be angry because I am so cute — school-failure lip-sync, 236 TikTok creators this week, not yet on Reels (Virlo); I wish for straight teeth Willow — lip-sync to the "I wish for" line from "Wait a Minute!", snapping an object (Virlo); Shoulder carry mirror selfie — carrying someone over one shoulder for a mirror selfie (Virlo); We felt the mog across the gym — "We just felt the mog all the way across the gym" audio, being "mogged" (Virlo); In this town everyone plays GTA 6 except me — GTA 6 variant with rhythmic breathing, 121 TikTok creators this week, not yet on Reels (Virlo); Don't let a fanatic see this — still Virlo's #1 Reels trend, 9 Reels, 55 creators this week (was 50 on Nov 29); First to react loses challenge — Virlo #4 trend, 7 Reels, 10 creators this week (Nov 30); sound: Blue Danube Waltz; Blindfold If You're Happy and You Know It challenge — Virlo #2 trend, 10 Reels, 11 creators; Bicep heart flex — no longer in Virlo's top 5 Reels trends (was #5, 42 Reels, 5 creators, fading); My coffee sounded weird this morning — Last Christmas starts when you stir (Later, Nov 27; Inmagic rising to watch, Nov 30); Candle makeup transformation — blow out the flame, cut to full glam (Later, Nov 27); Nobody cares what you wear to... — outfit montage flip (Later, Nov 27); My Kind of Christmas Tree — decorate a tree graphic with favourite products instead of ornaments (New Engen #1, updated Nov 27); 5 Stages of Being — five numbered clips, confident to chaotic, for any role (New Engen #2; original sound past 561 Reels); Kung Fu Fighting Bottle Stack — knock a bottle off a stack with one dramatic kick, to "Kung Fu Fighting" (New Engen #3; song past 164K Reels); I Feel Like I Haven't Done Much This Year — month-by-month year recap to "Coming Up Roses" (New Engen #4 / Later Nov 20; song past 154K Reels; Inmagic #1, Nov 30); Dear Santa, I'm a Size — "Dear Santa, I'm a size..." wishlist joke (New Engen #5 / Later Nov 20; "Last Christmas (Instrumental)"; Inmagic #3, Nov 30); It's NO-vember — stack short "NO" lines under "It's NO-vember."; pun expires Dec 1 (New Engen #6); Christmas Wrapping Paper Reveal — tear through wrapping paper to reveal a product or offer (New Engen #7; also listed by Drizzle Digital, Nov 23); My Moon My Man soft launch — FINNEAS's cover of "My Moon My Man" over soft-focus couple clips (New Engen #8; top trend on TikTok this week; Inmagic #5, Nov 30; Ignix #6, speetha version, 18K Reels); Paid Me No Mind — lip-sync "you paid me no mind", stressing a different word each time (New Engen #9; Inmagic #10, Nov 30 as "You paid me no mind"); Lately on My SD Card — SD card graphic opens a fast dump of recent clips and photos (New Engen #10); Get up, diva — fall down, get up, diva; comeback pep talk (Later, Nov 20); Appointment timestamps — day-in-the-life of one appointment, timestamps throughout (Later, Nov 13; Chatfuel Trend 03); Outfit transition — one camera spot, swap looks with a simple movement, to Britney Spears "3" (Later, Nov 13); Not every angel — "Not every angel can walk VSFS, some of us need to..." to JADE's "Angel of My Dreams" (Later, Nov 6); I just wanna — "I just wanna make a lot of money and..." to Tate McRae's "Housewife" (Later, Nov 6); Every girl for absolutely no reason — PJs to a brand-new fit for no reason, to "The Blue Danube Waltz" (Later, Nov 6); The Black Friday story reveal — 10–15 second mini-movie, offer revealed on the final beat (Chatfuel Trend 07, Nov 25; InMagic Nov 23); The switch to Christmas — flip a space or look from autumn to Christmas in one cut (Chatfuel Trend 04; Inmagic #4, Nov 30); The slow festive walk-through — slow walk-through of a festive space (Chatfuel Trend 05; Inmagic #6, Nov 30); Then and now — childhood photo to present day, to Pink Floyd's "Time" (Chatfuel Trend 06; Inmagic #2, Nov 30); The Blue Danube chore ballet — ballet-style choreography to "The Blue Danube Waltz" (Chatfuel Trend 08; Inmagic #7, Nov 30 — new this week; already in yesterday's ranked pool, so appendix only); Dame Hombro — shoulder-dance format (Chatfuel, earlier in November); Why would I deceive you? — deadpan "why would I deceive you?" format (Chatfuel, earlier in November); You're under arrest — playful arrest format for cafés, gyms and local services (Chatfuel niche picks); How I Imagine — Nuelink, Nov 24 update; Recharged — Nuelink, Nov 24 update; If You're Feeling Stressed — Nuelink, Nov 24 update; Life Is Already Hard — Nuelink, Nov 24 update; Too lazy to post [occasion] pics so here you go — screenshot of photo album (Hiperlocal, Nov 2026); There's 60g of protein in [thing] btw — protein-callout format (Hiperlocal, Nov 2026); Analog image frame trend — "The people make the place" (Hiperlocal, Nov 2026); What cool girls are posting in November — (Hiperlocal, Nov 2026; source @enfluence.studio); Performative-distress alarm clock videos — creators film themselves completing tasks to shut off apps like Erly (Lightreel, Nov 14–21); Looksmaxxing celebrity edits — dark synth-pop like 'The Perfect Girl' by Mareux (Lightreel, Nov 14–21); Couples debate content — using apps like Loverzz (Lightreel, Nov 14–21); GRWM hybrids — creators do beauty while doing something else (Lightreel, Nov 14–21); Shrek scene dubbed with Argentine voice — small dubbing account breakout (Lightreel, Nov 14–21); MyLyfe friend words montage — black screen cycling through increasingly intimate words for "friend", then best-friend montage (Lightreel, Nov 14–21); A day at my desk — Ramdam, Nov 24; I Hope You're Not One Of Those Girls — Ramdam, Nov 24; Last Christmas — Wham!, 944K Reels; the biggest holiday sound (SocialPilot, Nov 17–25); Tracygram Global #8, 811K Reels (Nov 30); It's Beginning to Look a Lot like Christmas — Michael Bublé (SocialPilot, Nov 17–25); Christmas Market — Eoneun, cozy instrumental for seasonal displays (SocialPilot; Chatfuel); November — Past Day, instrumental for business accounts (SocialPilot); Stop The Wedding! — Ashe, Reel count more than doubled to 82K (SocialPilot; InMagic rising); Tracygram Global #6, 116K Reels, flagged "Rising fast" (Nov 30); I Knew It, I Knew You — Taylor Swift (SocialPilot); Mr. Brightside — The Killers, #10 on Tracygram's Instagram chart, 102K Reels; the cure — Olivia Rodrigo, #7 on Tracygram's Instagram chart, 113K Reels; back to friends — sombr, #9 on Tracygram's Instagram chart, 1.1M Reels; Earrings — Malcolm Todd, #8 on Tracygram's Instagram chart, 196K Reels; stupid song — Olivia Rodrigo, #11 on Tracygram's Instagram chart, 96K Reels; Coming Up Roses — Harry Styles, 49K to 116K Reels in under three weeks (SocialPilot); Time — Pink Floyd, powers "little me vs. me now" glow-ups (SocialPilot; Chatfuel); Luminary — Joel Sunny, rising fast (Inztaup, Nov 26); DROP IT LIKE ITS HOT x STAYIN ALIVE (ALTÉGO MIX) — affirmation/mantras format (Buffer, November); Upside Down — before-and-after transitions (Buffer, November); Windows in Brazil (Sped Up) — GRWM styled as a computer loading screen (Buffer, November); November Rain — cinematic edits and epic travel footage (Buffer, November); Mix (Touch the Sky) — animated ON/OFF switch reveal (Buffer, November); My Own Universe — cozy autumn moments (Buffer, November); Pump It — labelled mini vlogs (Buffer, November); Patient Zero — Taylor Swift, wedding-day edits (Buffer; Aitechtonic); Nicole Kidman — ADELA, confident outfit-change reveal (Buffer; Aitechtonic); Jingle Bell Rock — Bobby Helms, Tracygram Global #7 today, 1.8M Reels (Nov 30); Underneath the Tree — Kelly Clarkson, Tracygram Global #9 today, 482K Reels, flagged "Rising fast" (Nov 30); FA FA FA (From "O.M: Operation Mole") — Sai Abhyankkar, Tracygram India #6 today, 114K Reels, flagged "Rising fast" (Nov 30); Ashke — Karan Aujla, Tracygram India #7 today, 786K Reels, flagged "Rising fast" (Nov 30); Veezha Veera (From "O.M: Operation Mole") — Sai Abhyankkar, Tracygram India #4 today, 418K Reels (Nov 30); Khat — Navjot Ahuja, Tracygram India #10 today, 1.2M Reels (Nov 30); Rathinamo (Female Version) — Saurav Srisan, Tracygram India #8 today, 275K Reels, flagged "Rising fast" (Nov 30); Suzuki (from GTAVI: The Album) — Tracygram Global "Rising fast" Nov 29; not flagged on Nov 30; Radhimaa (From "Think Indie") — Sai Abhyankkar, Tracygram India #8 today, 473K Reels (Nov 30); Young Folks — NCWU Spectrum, back in Virlo top 15 at #15, 26 new Reels in 7 days (Nov 30, 12:03 UTC rebuild); Gift Guide — seasonal gift-idea showcase format (Drizzle Digital, Nov 23; overlaps the "My Kind of Christmas Tree" gift-guide angle already in the feed); It's the Most Wonderful Time of the Year — Andy Williams, Virlo #11, 29 new Reels in 7 days (was #13, 26 on Nov 29); Tracygram Global #4, 456K Reels (Nov 30) (yesterday evening's scrub #1); A Charlie Brown Thanksgiving — Holiday Music &amp;amp; Sounds, Virlo #12, 29 new Reels in 7 days (was #15, 25); Ignix most Reels, 150K (Nov 30) (yesterday evening's scrub #2); Warm Winter Jazz — JAZZ BGMS, Virlo breakout: 12 of 15 uses in the last 7 days (was 7 of 10); Ignix #10, 15K Reels (Nov 30) (yesterday evening's scrub #3); Pesamale — Siri Xander, Arra Aria Khayal, Tracygram India "Rising fast" Nov 29; not flagged Nov 30 (yesterday evening's scrub #4); Going Home with You — claim-it-as-yours object clips (Drizzle Digital, Nov 23; yesterday evening's scrub #5); Well, Look at the Time — hourly product reminder format (Drizzle Digital, Nov 23; yesterday evening's scrub #6); Tilt Your Phone Down — perspective-shift message reveal (Drizzle Digital, Nov 23; yesterday evening's scrub #7); Timestamp Grid Format — multi-cell day-in-the-life grid (Drizzle Digital, Nov 23; yesterday evening's scrub #8); Peak Life Moments — satirical highs-and-lows timeline (Drizzle Digital, Nov 23; yesterday evening's scrub #9); Fall wishlist — seasonal wants carousel (SocialBee, Nov 26; yesterday evening's scrub #10); Burn This Shit Down — Travis Scott, Virlo #10, 29 new Reels in 7 days; Ignix #1 song on Instagram, 34K Reels (Nov 30) — already in yesterday's ranked pool, so appendix only; Santa Tell Me — Ariana Grande, Tracygram Global #10, 75K Reels, flagged "Rising fast" (Nov 30) — already in yesterday's ranked pool, so appendix only; Rinse &amp;amp; Repeat (Again) — Kolter, Riton, Kah-Lo, Ignix #9, 7.4K Reels (Nov 30); Christmas Whispers — Propaga Ideias&amp;amp;Sons, ScrollSonar #2, 1.2M views this week (Nov 30); Christmas Begins — Plusis Trio, ScrollSonar #4, 445.4K views this week (Nov 30); Tiny Text Reels — micro-sized text with relatable inner monologues, hot takes or mini-stories (Qndex, first seen Nov 18); 'Aneet and Ahaan' — celebrity couple airport-look walk, 38K likes (Last-24Hours, Nov 30); We'll feed you when — black-and-white gaunt face filter with the "We'll feed you when" text format (Virlo, Nov 30 — TikTok trend, 233 TikTok creators this week, fewer than 3 Reels so far); Genie you have 4 wishes glow up — a Genie granting four wishes for a glow up (Virlo, Nov 30 — TikTok trend, 160 TikTok creators this week, not yet on Reels); Beans Greens Potatoes Tomatoes Thanksgiving — Shirley Caesar listing foods: "I got beans, greens, potatoes, tomatoes…" (Virlo, Nov 30 — TikTok trend, 127 TikTok creators this week, not yet on Reels); My moon my meow cat — high-pitched meowing cover of "My Moon My Man" (Virlo, Nov 30 — TikTok trend, 284 TikTok creators this week, not yet on Reels); Love Me — JMSN (Virlo #14 on Nov 30; still #14 on Dec 1 with 23 new Reels in 7 days) — displaced Nov 30 Top 10 #1; Found — zach webb (Virlo breakout Nov 30; off the Dec 1 breakout list) — displaced Nov 30 Top 10 #2; My Name Is AK74 — Varinder Brar, Bohemia, Vicky Sandhu (still on Virlo's Dec 1 breakout list, 7 of 9 uses in 7 days) — displaced Nov 30 Top 10 #3; The GTA "mission" edit — everyday tasks as video-game missions (Inmagic, Nov 30) — displaced Nov 30 Top 10 #4; The everyday villain — villain soundtrack over harmless habits (Inmagic rising, Nov 30) — displaced Nov 30 Top 10 #5; Arz Kiya Hai | Coke Studio Bharat — Anuv Jain (Tracygram India #9, Nov 30) — displaced Nov 30 Top 10 #6; Alaakaa Loova Unplugged (Tracygram India rising fast, Nov 30) — displaced Nov 30 Top 10 #7; Run Away With Me — Carly Rae Jepsen (still on Virlo's Dec 1 breakout list, 13 of 16 uses in 7 days) — displaced Nov 30 Top 10 #8; Chills — 1NOVYX (Ignix #5, 24K Reels, Nov 30) — displaced Nov 30 Top 10 #9; Original audio — absolxtegoats, Virlo breakout: 12 of 15 uses in the last 7 days (Dec 1); Three Hand Jack — Brian Withycombe, SocialPilot #5, 188K Reels, Rising (Dec 2–10); These Words — Natasha Bedingfield, Badger, SocialPilot #7, 323K Reels (Dec 2–10); Easy — Commodores, SocialPilot #8, 142K Reels (Dec 2–10); You Make My Dreams (Come True) — Daryl Hall &amp;amp; John Oates, SocialPilot #10, 984K Reels (Dec 2–10); oh yeah? — Steve Lacy, SocialPilot #11, 339K Reels (Dec 2–10); Ring Ring Ring — Tyler, The Creator, SocialPilot #12, 69K Reels, Rising (Dec 2–10); This Right Here? 10/10 — neabeauty.ca (Original Audio), SocialPilot template #3, 66K Reels (Dec 2–10); The "GTA x Me" Trend — show off your niche using GTA's CJ character (Nuelink, December); The "It's Tiiiiiiime" Trend — Christmas-content kickoff carousel (Nuelink, December); Back To Black — Amy Winehouse, ContentScout fashion Reels audio #1, 2.3M avg. views (Dec 1); Lucky Star — Madonna, ContentScout fashion Reels audio #2 (Dec 1); Careless Whisper — George Michael, ContentScout fashion Reels audio #3 (Dec 1); Imma Be — The Black Eyed Peas, ContentScout fashion Reels audio #4 (Dec 1); Pretty Slowly — Benson Boone, ContentScout travel Reels audio #2 (Dec 1); Sailor Song — Gigi Perez, ContentScout travel Reels audio #3 (Dec 1); Genie, you have 4 wishes — grant-me-a-wish glow-up (Chatfuel, Dec 1) — displaced morning Top 10 #1; Wearing vs Styling — same outfit, two takes (Chatfuel, Dec 1) — displaced morning Top 10 #2; Deck The Halls (Jazz) — Global Genius, SocialPilot #1 — displaced morning Top 10 #3; white xmas — Sabrina Carpenter, SocialPilot #2 — displaced morning Top 10 #4; Vogue (Single Version) — Madonna, SocialPilot #3 — displaced morning Top 10 #5; Who You Share it with — Layup, SocialPilot #4 — displaced morning Top 10 #6; Me And The Devil Instrumental — Ergashov, Virlo #12 — displaced morning Top 10 #7; Seet Lehar — Filmy, Riyaazi, Kabo #5 — displaced morning Top 10 #8; Christmas Tree Filming Hack — lights-only exposure trick (SocialPilot template #1) — displaced morning Top 10 #9; Give Me a Sign — ask-for-a-sign sales format (SocialPilot template #2) — displaced morning Top 10 #10; GTA 6 search records — "nickeh30 gta 6" +58,000%, "GTA 6 Thrax", Vice City portal (ViralDose, Dec 2 post) — new title, not in Top 10; The "Go Up" Trend — before-and-after / milestone format, sound not named on the page (Nuelink, December page, published Nov 24); KALYANI (Remix) — ARJN, KDS, FIFTY4, Shreya Ghoshal, Tracygram India #9, 2.1M Reels (Dec 1); Comment "December" to manifest the best month — December-manifest format, 1.1M Reels, Stage Peak (SocialPilot template; heading not readable in the fetch, titled from the on-screen text); "Huss Huss Huss" — stay-in-and-grind anthem (ViralDose, Dec 2 post) — displaced Dec 1 midday Top 10 #1; Avengers: Doomsday final trailer reactions (ViralDose, Dec 1 post) — displaced Dec 1 midday Top 10 #2; "This is your sign" format (ViralDose, Dec 1 post) — displaced Dec 1 midday Top 10 #3; Spotify Wrapped 2026 year-in-review posts (ViralDose, Dec 2 post) — displaced Dec 1 midday Top 10 #4; The "Touch My Body" dance (ViralDose, Dec 2 post) — displaced Dec 1 midday Top 10 #5; GTA 6 endings and Niko Bellic (ViralDose, Dec 1 post) — displaced Dec 1 midday Top 10 #6; MasterChef Cat AI (ViralDose, Dec 1 post) — displaced Dec 1 midday Top 10 #7; Vlogmas 2026 intros (ViralDose, Dec 2 post) — displaced Dec 1 midday Top 10 #8; "I Start My New Life Today" audio (ViralDose, Dec 2 post) — displaced Dec 1 midday Top 10 #9; AI video wave: "Two Shots of Vodka" + PS2 Filter (ViralDose, Dec 2 post) — displaced Dec 1 midday Top 10 #10; Shoulder carry mirror selfie — TikTok-only so far, 173 TikTok creators this week (Virlo, Dec 2) — new title, not in Top 10; "Holiday Bells" — Scott Dugdale (Kabo, Dec 2) — displaced carried-forward morning Top 10 #1. NOTE: Kabo's 18:25 UTC snapshot no longer shows it in the visible top 5, and the hidden #6 row (1.7M, +12.2K) does not match its 2.6M at midday — its current rank/count is unconfirmed, see the Kabo flag above.; "Brownie" — Cheema Y, Gur Sidhu (Tracygram, Dec 2) — displaced carried-forward morning Top 10 #2; "Luxury" — Cheema Y, Gur Sidhu (Tracygram, Dec 2) — displaced carried-forward morning Top 10 #3; "Land of Ooo" — Soleux, whoisiiizzy (Virlo breakout, Dec 2) — displaced carried-forward morning Top 10 #4; "Baba Marley" — Cheema Y, Gur Sidhu (Tracygram, Dec 2) — displaced carried-forward morning Top 10 #5; "Make Me Proud (feat. Nicki Minaj)" — Drake (Virlo breakout, Dec 2) — displaced carried-forward morning Top 10 #6; MrBeast "Can Arnold Schwarzenegger Guess the Weight?" — YouTube Short, 50M views in about two days (ViralDose, Dec 3 post) — new title, not in Top 10 (YouTube Short, not a Reels format); "Put My Truck in GTA 6" — AI truck-in-Vice-City trend (ViralDose, Dec 3 post) — displaced Dec 2 evening Top 10 #1; Banana Leaf Flying AI — AI comedy, banana-leaf wings over crocodile river (ViralDose, Dec 3 post) — displaced Dec 2 evening Top 10 #2; "Drunk Santa" AI clips — Christmas AI wave (ViralDose, Dec 3 post) — displaced Dec 2 evening Top 10 #3; "Christmas Hug From Heaven" — AI festive hug with a lost loved one (ViralDose, Dec 3 post) — displaced Dec 2 evening Top 10 #4; "AI Grandma" videos — Christmas AI wave (ViralDose, Dec 3 post) — displaced Dec 2 evening Top 10 #5; "Last Christmas X Phat winter dance" — winter dance to Wham!'s "Last Christmas" (Virlo, Dec 3) — displaced Dec 3 morning Top 10 #1; "Sajan Sajan - Dark Flip" — Bollywood dark-flip remix (Virlo, Dec 3) — displaced Dec 3 morning Top 10 #2; "Midnight Dreamer" — Giulio Cercato (Virlo, Dec 3) — displaced Dec 3 morning Top 10 #3; "Christmas Vibes" — AndrisMusic (Virlo, Dec 3) — displaced Dec 3 morning Top 10 #4; "Ultio" — HEALER (Virlo, Dec 3) — displaced Dec 3 morning Top 10 #5; "Snowman" — Sia (Tracygram, Dec 3) — displaced Dec 3 morning Top 10 #6; "Louie V (feat. Gurlez Akhtar)" — Cheema Y, Gur Sidhu (Tracygram, Dec 3) — displaced Dec 3 morning Top 10 #7; "She say do you love me makeup transition" — God's Plan / Love Me mashup, before-and-after transition (Virlo, Dec 4) — TikTok-not-yet item, 178 new TikTok creators this week, fewer than 3 Reels so far; appendix only, not a Reels trend yet; When life gives you… (SocialBee, Nov 26); These can coexist btw (SocialBee, Nov 26); LOVE letters stop-motion (love me snippet); Them Changes; Lady Killers II; Good Girls Go Bad; This Is Private Property; Grr Mondays; About You book/reader/location split-screen; La La La; Hooligan; FYA; Boom Clap; I Know What You Want x Madison Calley; My Moon My Man (Abachia); Original audio (bydastann); Twinkling Lights (Reimagined) — Auni (Virlo songs #10, 30 new Reels/7d) (Dec 9 Top 10); Kya Baat Hai (feat. Pranjal Dahiya) — Bintu Pabra, Manisha Sharma (Virlo breakout, 9 videos/7d) (Dec 9 Top 10); Aeroplane (From "Think Indie") — Paal Dabba (Virlo songs #9, 26 new Reels/7d) — RETURNING to the top 15 after dropping out Dec 10; already seen before that; Saxophone Getting Louder — NDIOUGA KÉBÉ RECORDS (Virlo songs #10, 26 new Reels/7d) (Dec 10 Top 10); 1920's Romantic Love — Harbour House (Virlo breakout, 9 videos/7d) (Dec 10 Top 10); Labyrinth — Alex Hieu (Virlo breakout, 9 videos/7d, 12/30d); Elf on the Shelf proof and ideas — Virlo formats #1, 6 Reels; December Magic — Peaceful Reveries (Virlo songs #1, 200 new Reels/7d); Love is Blind (feat. Jung Kook of BTS) — CODE KUNST, Jung Kook (Virlo songs #4, 34 new Reels/7d); The End Of The World (From "Avengers: Doomsday") — SIENNA SPIRO (Virlo songs #11, 27 new Reels/7d); Malang (Title Track) — Ved Sharma, Kunaal Vermaa, Haarsh Limbachiyaa (Virlo breakout, 23 videos/7d). Canva/template/app-promo posts were filtered out before this list (see scrub file). Engagement: engagement not verified (UNVERIFIED engagement). Score: virality 3/5 + growth 3/5 + sentiment 4/5 = 10/15.</description>
+      <guid isPermaLink="true">https://newengen.com/insights/instagram-trends/#full-list-appendix-dec-13</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <description>New today. Trend-page scrub appendix — Dec 13. The full list of actual trends found on Instagram trend-reporting pages, listed here at the bottom for reference, not individually ranked or itemized as feed trends. Go to color candy game — partner candy-guessing game (Virlo #5 Reels trend, 5 Reels, 13 creators this week, Nov 30); How dudes act after putting on a skull cap — instant-persona bit (Virlo, Nov 29); Closing the door prank — fake door-slam run-through (Virlo, Nov 29); While they're out partying btw — rhythmic-breathing callout, 7 Reels, 162 creators this week (was 169 on Nov 29) (Virlo, Nov 30); POV: you're the villain but... — villain-monologue lip-sync (Virlo, Nov 29); Sleigh Ride — The Ronettes, new #13 on Tracygram Nov 29, 195,963 Reels on day 1 (Tracygram; the Top 15 widget failed to load a 28th straight day on Nov 30, so this is carried from the Nov 29 morning read); Christmas (Baby Please Come Home) — Darlene Love, new #15 on Tracygram Nov 29, 186,559 Reels on day 1 (Tracygram; Top 15 widget failed again Nov 30, carried from the Nov 29 morning read); Pretty Little Liars -A messages — anonymous texter calls you out (Virlo Reels #1 content trend, 32 creators, 8 on IG); All I Want For Christmas Is You — Mariah Carey climbs to Virlo #9, 31 new Reels in 7 days (was #10, 27 on Nov 29) (already in the feed as the day-10 Signal); Think I'm going dumb — ACE aqugounk, Virlo #5, 42 new Reels in 7 days (was #7, 44 on Nov 29); Flower In A Hurricane — GTA 6 anthem, Virlo #1 sound, 101 new Reels in 7 days (was 137 on Nov 29) (Virlo, Nov 30, 12:03 UTC rebuild); Tracygram Global #3, 503K Reels; GTA 6 (Grand Theft Auto Six Song) — AURIX232, Virlo #3, 61 new Reels in 7 days (was 88 on Nov 29); Dilruba Dilnasheen — Kabo #1, 4.1M Reels, +195.3K in 24h (+5.0%), top Reel 6.8M views (Kabo snapshot Nov 30, 06:25 UTC); Virlo #2, 82 new Reels in 7 days (was 95); Tracygram India #1, 3.7M Reels; Grand Theft Auto: San Andreas (Official Theme Song) — Michael Hunter, Virlo #4, 50 new Reels in 7 days (was 65); Vice City — Neon Dust, Virlo #6, 39 new Reels in 7 days (was 62); Body Language — Just4U, Virlo #7, 37 new Reels in 7 days (was 45); Crazy For You — Lana Del Rey, Virlo #8, 33 new Reels in 7 days (was 42); breakout: 33 of 53 uses in 30 days; Blood In Your Eyes (from GTAVI: The Album) — Tove Lo, dropped out of Virlo top 15 in the Nov 30 rebuild (was #9, 30 new Reels); Evergreen — Richy Mitch &amp;amp; the Coal Miners, dropped out of Virlo top 15 in the Nov 30 rebuild (was #12, 27 new Reels); NON MI INNAMORERÓ (Brazilian Remix) — Pucho, Gordinho Bolado, Mia, Cristy, dropped out of Virlo top 15 in the Nov 30 rebuild (was #11, 27 new Reels); Housewife — Tate McRae, dropped out of Virlo top 15 in the Nov 30 rebuild (was #14, 26 new Reels); Tracygram #4 global on Nov 29, 438K Reels; Runaway (feat. Pusha T) — Kanye West, back in Virlo top 15 at #13, 28 new Reels in 7 days (Nov 30, 12:03 UTC rebuild); Starting From Zero (feat. Michael McDonald) [From GTAVI: Original Score] — Justice, breakout: 15 of 22 uses in the last 7 days (was 16 of 19); Ignix #8, 8K Reels (Nov 30); Yellow — Coldplay, breakout: 19 of 25 uses in the last 7 days (Virlo); Ignix #7, 60K Reels (Nov 30); Hollaback Girl — Gwen Stefani, breakout: 15 of 21 uses in the last 7 days (was 16 of 21); LOS VOLTAJE (Super Slowed) — Sayfalse, Yb Wasg'ood, Ariis, no longer on Virlo's breakout list in the Nov 30 rebuild (was 11 of 14 uses in the last 7 days); Meow Meow (From "Kanthaswamy") — Devi Sri Prasad, Vikram, Priya Hemesh, Viveka, breakout: 10 of 13 uses in the last 7 days (was 7 of 10); Go Easy (from GTAVI: The Album) — Dua Lipa, breakout: 15 of 24 uses in the last 7 days (was 13 of 21); Ignix #3, 28K Reels, biggest climber +7 (Nov 30); Hawaiian Roller Coaster Ride — Mark Keali'i Ho'omalu, Kamehameha Schools Children's Chorus, no longer on Virlo's breakout list in the Nov 30 rebuild (was 12 of 21 uses in the last 7 days); Achchi Lagti Ho — Udit Narayan, Kavita Krishnamurthy, Kabo #2: 5M Reels, +26.2K in 24h, top Reel 2.4M views (Kabo snapshot Nov 30, 06:25 UTC); BbY WOW — KAROL G, Judeline, rusowsky, Kabo #4: 1.7M Reels, +17.1K in 24h, top Reel 953.1K views; Tracygram #1 global, 1.7M Reels; Barsaat — Banjaare, Roni, Kabo #5: 1.6M Reels, +13.2K in 24h, top Reel 1.5M views; Alfaaz — Hamza Malik, Zain Zohaib, Kabo #3: 1.5M Reels, +18.4K in 24h, top Reel 1M views; Tracygram India #3, 1.5M Reels; Last Thing You Need (from GTAVI: The Album) — Morgan Wallen, Tracygram #11, 20,111 Reels, +201/day (Nov 29); Rockin' Around The Christmas Tree — Brenda Lee, Tracygram global #5, 1.9M Reels (Nov 30); Guzarish — Satinder Sartaaj, Tracygram India #2, 5.6M Reels (Nov 30); Choosin' Texas — Ella Langley, flagged "Rising fast" on Tracygram Global (Nov 30); was #10 global, 183K Reels on Nov 29; Sean O'Pry snapping fingers meme — Virlo reels #2, 30 creators, TikTok-led (0 on IG); Slowed Acoustic 'The Night We Met' — Virlo reels #3, 150 creators, TikTok-led (0 on IG); Wizard Cat at Keyboard — Virlo reels #4, 27 creators, TikTok-led; Teaching him new habits — Virlo reels #5, 21 creators, TikTok-led; Sheldon Lee Cooper You Dog — Virlo reels #6, 6 creators, TikTok-led; Who's That? soft launch — man repeating "Wait hold on, who's that?", 283 TikTok creators this week, not yet on Reels (Virlo); Teacher don't be angry because I am so cute — school-failure lip-sync, 236 TikTok creators this week, not yet on Reels (Virlo); I wish for straight teeth Willow — lip-sync to the "I wish for" line from "Wait a Minute!", snapping an object (Virlo); Shoulder carry mirror selfie — carrying someone over one shoulder for a mirror selfie (Virlo); We felt the mog across the gym — "We just felt the mog all the way across the gym" audio, being "mogged" (Virlo); In this town everyone plays GTA 6 except me — GTA 6 variant with rhythmic breathing, 121 TikTok creators this week, not yet on Reels (Virlo); Don't let a fanatic see this — still Virlo's #1 Reels trend, 9 Reels, 55 creators this week (was 50 on Nov 29); First to react loses challenge — Virlo #4 trend, 7 Reels, 10 creators this week (Nov 30); sound: Blue Danube Waltz; Blindfold If You're Happy and You Know It challenge — Virlo #2 trend, 10 Reels, 11 creators; Bicep heart flex — no longer in Virlo's top 5 Reels trends (was #5, 42 Reels, 5 creators, fading); My coffee sounded weird this morning — Last Christmas starts when you stir (Later, Nov 27; Inmagic rising to watch, Nov 30); Candle makeup transformation — blow out the flame, cut to full glam (Later, Nov 27); Nobody cares what you wear to... — outfit montage flip (Later, Nov 27); My Kind of Christmas Tree — decorate a tree graphic with favourite products instead of ornaments (New Engen #1, updated Nov 27); 5 Stages of Being — five numbered clips, confident to chaotic, for any role (New Engen #2; original sound past 561 Reels); Kung Fu Fighting Bottle Stack — knock a bottle off a stack with one dramatic kick, to "Kung Fu Fighting" (New Engen #3; song past 164K Reels); I Feel Like I Haven't Done Much This Year — month-by-month year recap to "Coming Up Roses" (New Engen #4 / Later Nov 20; song past 154K Reels; Inmagic #1, Nov 30); Dear Santa, I'm a Size — "Dear Santa, I'm a size..." wishlist joke (New Engen #5 / Later Nov 20; "Last Christmas (Instrumental)"; Inmagic #3, Nov 30); It's NO-vember — stack short "NO" lines under "It's NO-vember."; pun expires Dec 1 (New Engen #6); Christmas Wrapping Paper Reveal — tear through wrapping paper to reveal a product or offer (New Engen #7; also listed by Drizzle Digital, Nov 23); My Moon My Man soft launch — FINNEAS's cover of "My Moon My Man" over soft-focus couple clips (New Engen #8; top trend on TikTok this week; Inmagic #5, Nov 30; Ignix #6, speetha version, 18K Reels); Paid Me No Mind — lip-sync "you paid me no mind", stressing a different word each time (New Engen #9; Inmagic #10, Nov 30 as "You paid me no mind"); Lately on My SD Card — SD card graphic opens a fast dump of recent clips and photos (New Engen #10); Get up, diva — fall down, get up, diva; comeback pep talk (Later, Nov 20); Appointment timestamps — day-in-the-life of one appointment, timestamps throughout (Later, Nov 13; Chatfuel Trend 03); Outfit transition — one camera spot, swap looks with a simple movement, to Britney Spears "3" (Later, Nov 13); Not every angel — "Not every angel can walk VSFS, some of us need to..." to JADE's "Angel of My Dreams" (Later, Nov 6); I just wanna — "I just wanna make a lot of money and..." to Tate McRae's "Housewife" (Later, Nov 6); Every girl for absolutely no reason — PJs to a brand-new fit for no reason, to "The Blue Danube Waltz" (Later, Nov 6); The Black Friday story reveal — 10–15 second mini-movie, offer revealed on the final beat (Chatfuel Trend 07, Nov 25; InMagic Nov 23); The switch to Christmas — flip a space or look from autumn to Christmas in one cut (Chatfuel Trend 04; Inmagic #4, Nov 30); The slow festive walk-through — slow walk-through of a festive space (Chatfuel Trend 05; Inmagic #6, Nov 30); Then and now — childhood photo to present day, to Pink Floyd's "Time" (Chatfuel Trend 06; Inmagic #2, Nov 30); The Blue Danube chore ballet — ballet-style choreography to "The Blue Danube Waltz" (Chatfuel Trend 08; Inmagic #7, Nov 30 — new this week; already in yesterday's ranked pool, so appendix only); Dame Hombro — shoulder-dance format (Chatfuel, earlier in November); Why would I deceive you? — deadpan "why would I deceive you?" format (Chatfuel, earlier in November); You're under arrest — playful arrest format for cafés, gyms and local services (Chatfuel niche picks); How I Imagine — Nuelink, Nov 24 update; Recharged — Nuelink, Nov 24 update; If You're Feeling Stressed — Nuelink, Nov 24 update; Life Is Already Hard — Nuelink, Nov 24 update; Too lazy to post [occasion] pics so here you go — screenshot of photo album (Hiperlocal, Nov 2026); There's 60g of protein in [thing] btw — protein-callout format (Hiperlocal, Nov 2026); Analog image frame trend — "The people make the place" (Hiperlocal, Nov 2026); What cool girls are posting in November — (Hiperlocal, Nov 2026; source @enfluence.studio); Performative-distress alarm clock videos — creators film themselves completing tasks to shut off apps like Erly (Lightreel, Nov 14–21); Looksmaxxing celebrity edits — dark synth-pop like 'The Perfect Girl' by Mareux (Lightreel, Nov 14–21); Couples debate content — using apps like Loverzz (Lightreel, Nov 14–21); GRWM hybrids — creators do beauty while doing something else (Lightreel, Nov 14–21); Shrek scene dubbed with Argentine voice — small dubbing account breakout (Lightreel, Nov 14–21); MyLyfe friend words montage — black screen cycling through increasingly intimate words for "friend", then best-friend montage (Lightreel, Nov 14–21); A day at my desk — Ramdam, Nov 24; I Hope You're Not One Of Those Girls — Ramdam, Nov 24; Last Christmas — Wham!, 944K Reels; the biggest holiday sound (SocialPilot, Nov 17–25); Tracygram Global #8, 811K Reels (Nov 30); It's Beginning to Look a Lot like Christmas — Michael Bublé (SocialPilot, Nov 17–25); Christmas Market — Eoneun, cozy instrumental for seasonal displays (SocialPilot; Chatfuel); November — Past Day, instrumental for business accounts (SocialPilot); Stop The Wedding! — Ashe, Reel count more than doubled to 82K (SocialPilot; InMagic rising); Tracygram Global #6, 116K Reels, flagged "Rising fast" (Nov 30); I Knew It, I Knew You — Taylor Swift (SocialPilot); Mr. Brightside — The Killers, #10 on Tracygram's Instagram chart, 102K Reels; the cure — Olivia Rodrigo, #7 on Tracygram's Instagram chart, 113K Reels; back to friends — sombr, #9 on Tracygram's Instagram chart, 1.1M Reels; Earrings — Malcolm Todd, #8 on Tracygram's Instagram chart, 196K Reels; stupid song — Olivia Rodrigo, #11 on Tracygram's Instagram chart, 96K Reels; Coming Up Roses — Harry Styles, 49K to 116K Reels in under three weeks (SocialPilot); Time — Pink Floyd, powers "little me vs. me now" glow-ups (SocialPilot; Chatfuel); Luminary — Joel Sunny, rising fast (Inztaup, Nov 26); DROP IT LIKE ITS HOT x STAYIN ALIVE (ALTÉGO MIX) — affirmation/mantras format (Buffer, November); Upside Down — before-and-after transitions (Buffer, November); Windows in Brazil (Sped Up) — GRWM styled as a computer loading screen (Buffer, November); November Rain — cinematic edits and epic travel footage (Buffer, November); Mix (Touch the Sky) — animated ON/OFF switch reveal (Buffer, November); My Own Universe — cozy autumn moments (Buffer, November); Pump It — labelled mini vlogs (Buffer, November); Patient Zero — Taylor Swift, wedding-day edits (Buffer; Aitechtonic); Nicole Kidman — ADELA, confident outfit-change reveal (Buffer; Aitechtonic); Jingle Bell Rock — Bobby Helms, Tracygram Global #7 today, 1.8M Reels (Nov 30); Underneath the Tree — Kelly Clarkson, Tracygram Global #9 today, 482K Reels, flagged "Rising fast" (Nov 30); FA FA FA (From "O.M: Operation Mole") — Sai Abhyankkar, Tracygram India #6 today, 114K Reels, flagged "Rising fast" (Nov 30); Ashke — Karan Aujla, Tracygram India #7 today, 786K Reels, flagged "Rising fast" (Nov 30); Veezha Veera (From "O.M: Operation Mole") — Sai Abhyankkar, Tracygram India #4 today, 418K Reels (Nov 30); Khat — Navjot Ahuja, Tracygram India #10 today, 1.2M Reels (Nov 30); Rathinamo (Female Version) — Saurav Srisan, Tracygram India #8 today, 275K Reels, flagged "Rising fast" (Nov 30); Suzuki (from GTAVI: The Album) — Tracygram Global "Rising fast" Nov 29; not flagged on Nov 30; Radhimaa (From "Think Indie") — Sai Abhyankkar, Tracygram India #8 today, 473K Reels (Nov 30); Young Folks — NCWU Spectrum, back in Virlo top 15 at #15, 26 new Reels in 7 days (Nov 30, 12:03 UTC rebuild); Gift Guide — seasonal gift-idea showcase format (Drizzle Digital, Nov 23; overlaps the "My Kind of Christmas Tree" gift-guide angle already in the feed); It's the Most Wonderful Time of the Year — Andy Williams, Virlo #11, 29 new Reels in 7 days (was #13, 26 on Nov 29); Tracygram Global #4, 456K Reels (Nov 30) (yesterday evening's scrub #1); A Charlie Brown Thanksgiving — Holiday Music &amp;amp; Sounds, Virlo #12, 29 new Reels in 7 days (was #15, 25); Ignix most Reels, 150K (Nov 30) (yesterday evening's scrub #2); Warm Winter Jazz — JAZZ BGMS, Virlo breakout: 12 of 15 uses in the last 7 days (was 7 of 10); Ignix #10, 15K Reels (Nov 30) (yesterday evening's scrub #3); Pesamale — Siri Xander, Arra Aria Khayal, Tracygram India "Rising fast" Nov 29; not flagged Nov 30 (yesterday evening's scrub #4); Going Home with You — claim-it-as-yours object clips (Drizzle Digital, Nov 23; yesterday evening's scrub #5); Well, Look at the Time — hourly product reminder format (Drizzle Digital, Nov 23; yesterday evening's scrub #6); Tilt Your Phone Down — perspective-shift message reveal (Drizzle Digital, Nov 23; yesterday evening's scrub #7); Timestamp Grid Format — multi-cell day-in-the-life grid (Drizzle Digital, Nov 23; yesterday evening's scrub #8); Peak Life Moments — satirical highs-and-lows timeline (Drizzle Digital, Nov 23; yesterday evening's scrub #9); Fall wishlist — seasonal wants carousel (SocialBee, Nov 26; yesterday evening's scrub #10); Burn This Shit Down — Travis Scott, Virlo #10, 29 new Reels in 7 days; Ignix #1 song on Instagram, 34K Reels (Nov 30) — already in yesterday's ranked pool, so appendix only; Santa Tell Me — Ariana Grande, Tracygram Global #10, 75K Reels, flagged "Rising fast" (Nov 30) — already in yesterday's ranked pool, so appendix only; Rinse &amp;amp; Repeat (Again) — Kolter, Riton, Kah-Lo, Ignix #9, 7.4K Reels (Nov 30); Christmas Whispers — Propaga Ideias&amp;amp;Sons, ScrollSonar #2, 1.2M views this week (Nov 30); Christmas Begins — Plusis Trio, ScrollSonar #4, 445.4K views this week (Nov 30); Tiny Text Reels — micro-sized text with relatable inner monologues, hot takes or mini-stories (Qndex, first seen Nov 18); 'Aneet and Ahaan' — celebrity couple airport-look walk, 38K likes (Last-24Hours, Nov 30); We'll feed you when — black-and-white gaunt face filter with the "We'll feed you when" text format (Virlo, Nov 30 — TikTok trend, 233 TikTok creators this week, fewer than 3 Reels so far); Genie you have 4 wishes glow up — a Genie granting four wishes for a glow up (Virlo, Nov 30 — TikTok trend, 160 TikTok creators this week, not yet on Reels); Beans Greens Potatoes Tomatoes Thanksgiving — Shirley Caesar listing foods: "I got beans, greens, potatoes, tomatoes…" (Virlo, Nov 30 — TikTok trend, 127 TikTok creators this week, not yet on Reels); My moon my meow cat — high-pitched meowing cover of "My Moon My Man" (Virlo, Nov 30 — TikTok trend, 284 TikTok creators this week, not yet on Reels); Love Me — JMSN (Virlo #14 on Nov 30; still #14 on Dec 1 with 23 new Reels in 7 days) — displaced Nov 30 Top 10 #1; Found — zach webb (Virlo breakout Nov 30; off the Dec 1 breakout list) — displaced Nov 30 Top 10 #2; My Name Is AK74 — Varinder Brar, Bohemia, Vicky Sandhu (still on Virlo's Dec 1 breakout list, 7 of 9 uses in 7 days) — displaced Nov 30 Top 10 #3; The GTA "mission" edit — everyday tasks as video-game missions (Inmagic, Nov 30) — displaced Nov 30 Top 10 #4; The everyday villain — villain soundtrack over harmless habits (Inmagic rising, Nov 30) — displaced Nov 30 Top 10 #5; Arz Kiya Hai | Coke Studio Bharat — Anuv Jain (Tracygram India #9, Nov 30) — displaced Nov 30 Top 10 #6; Alaakaa Loova Unplugged (Tracygram India rising fast, Nov 30) — displaced Nov 30 Top 10 #7; Run Away With Me — Carly Rae Jepsen (still on Virlo's Dec 1 breakout list, 13 of 16 uses in 7 days) — displaced Nov 30 Top 10 #8; Chills — 1NOVYX (Ignix #5, 24K Reels, Nov 30) — displaced Nov 30 Top 10 #9; Original audio — absolxtegoats, Virlo breakout: 12 of 15 uses in the last 7 days (Dec 1); Three Hand Jack — Brian Withycombe, SocialPilot #5, 188K Reels, Rising (Dec 2–10); These Words — Natasha Bedingfield, Badger, SocialPilot #7, 323K Reels (Dec 2–10); Easy — Commodores, SocialPilot #8, 142K Reels (Dec 2–10); You Make My Dreams (Come True) — Daryl Hall &amp;amp; John Oates, SocialPilot #10, 984K Reels (Dec 2–10); oh yeah? — Steve Lacy, SocialPilot #11, 339K Reels (Dec 2–10); Ring Ring Ring — Tyler, The Creator, SocialPilot #12, 69K Reels, Rising (Dec 2–10); This Right Here? 10/10 — neabeauty.ca (Original Audio), SocialPilot template #3, 66K Reels (Dec 2–10); The "GTA x Me" Trend — show off your niche using GTA's CJ character (Nuelink, December); The "It's Tiiiiiiime" Trend — Christmas-content kickoff carousel (Nuelink, December); Back To Black — Amy Winehouse, ContentScout fashion Reels audio #1, 2.3M avg. views (Dec 1); Lucky Star — Madonna, ContentScout fashion Reels audio #2 (Dec 1); Careless Whisper — George Michael, ContentScout fashion Reels audio #3 (Dec 1); Imma Be — The Black Eyed Peas, ContentScout fashion Reels audio #4 (Dec 1); Pretty Slowly — Benson Boone, ContentScout travel Reels audio #2 (Dec 1); Sailor Song — Gigi Perez, ContentScout travel Reels audio #3 (Dec 1); Genie, you have 4 wishes — grant-me-a-wish glow-up (Chatfuel, Dec 1) — displaced morning Top 10 #1; Wearing vs Styling — same outfit, two takes (Chatfuel, Dec 1) — displaced morning Top 10 #2; Deck The Halls (Jazz) — Global Genius, SocialPilot #1 — displaced morning Top 10 #3; white xmas — Sabrina Carpenter, SocialPilot #2 — displaced morning Top 10 #4; Vogue (Single Version) — Madonna, SocialPilot #3 — displaced morning Top 10 #5; Who You Share it with — Layup, SocialPilot #4 — displaced morning Top 10 #6; Me And The Devil Instrumental — Ergashov, Virlo #12 — displaced morning Top 10 #7; Seet Lehar — Filmy, Riyaazi, Kabo #5 — displaced morning Top 10 #8; Christmas Tree Filming Hack — lights-only exposure trick (SocialPilot template #1) — displaced morning Top 10 #9; Give Me a Sign — ask-for-a-sign sales format (SocialPilot template #2) — displaced morning Top 10 #10; GTA 6 search records — "nickeh30 gta 6" +58,000%, "GTA 6 Thrax", Vice City portal (ViralDose, Dec 2 post) — new title, not in Top 10; The "Go Up" Trend — before-and-after / milestone format, sound not named on the page (Nuelink, December page, published Nov 24); KALYANI (Remix) — ARJN, KDS, FIFTY4, Shreya Ghoshal, Tracygram India #9, 2.1M Reels (Dec 1); Comment "December" to manifest the best month — December-manifest format, 1.1M Reels, Stage Peak (SocialPilot template; heading not readable in the fetch, titled from the on-screen text); "Huss Huss Huss" — stay-in-and-grind anthem (ViralDose, Dec 2 post) — displaced Dec 1 midday Top 10 #1; Avengers: Doomsday final trailer reactions (ViralDose, Dec 1 post) — displaced Dec 1 midday Top 10 #2; "This is your sign" format (ViralDose, Dec 1 post) — displaced Dec 1 midday Top 10 #3; Spotify Wrapped 2026 year-in-review posts (ViralDose, Dec 2 post) — displaced Dec 1 midday Top 10 #4; The "Touch My Body" dance (ViralDose, Dec 2 post) — displaced Dec 1 midday Top 10 #5; GTA 6 endings and Niko Bellic (ViralDose, Dec 1 post) — displaced Dec 1 midday Top 10 #6; MasterChef Cat AI (ViralDose, Dec 1 post) — displaced Dec 1 midday Top 10 #7; Vlogmas 2026 intros (ViralDose, Dec 2 post) — displaced Dec 1 midday Top 10 #8; "I Start My New Life Today" audio (ViralDose, Dec 2 post) — displaced Dec 1 midday Top 10 #9; AI video wave: "Two Shots of Vodka" + PS2 Filter (ViralDose, Dec 2 post) — displaced Dec 1 midday Top 10 #10; Shoulder carry mirror selfie — TikTok-only so far, 173 TikTok creators this week (Virlo, Dec 2) — new title, not in Top 10; "Holiday Bells" — Scott Dugdale (Kabo, Dec 2) — displaced carried-forward morning Top 10 #1. NOTE: Kabo's 18:25 UTC snapshot no longer shows it in the visible top 5, and the hidden #6 row (1.7M, +12.2K) does not match its 2.6M at midday — its current rank/count is unconfirmed, see the Kabo flag above.; "Brownie" — Cheema Y, Gur Sidhu (Tracygram, Dec 2) — displaced carried-forward morning Top 10 #2; "Luxury" — Cheema Y, Gur Sidhu (Tracygram, Dec 2) — displaced carried-forward morning Top 10 #3; "Land of Ooo" — Soleux, whoisiiizzy (Virlo breakout, Dec 2) — displaced carried-forward morning Top 10 #4; "Baba Marley" — Cheema Y, Gur Sidhu (Tracygram, Dec 2) — displaced carried-forward morning Top 10 #5; "Make Me Proud (feat. Nicki Minaj)" — Drake (Virlo breakout, Dec 2) — displaced carried-forward morning Top 10 #6; MrBeast "Can Arnold Schwarzenegger Guess the Weight?" — YouTube Short, 50M views in about two days (ViralDose, Dec 3 post) — new title, not in Top 10 (YouTube Short, not a Reels format); "Put My Truck in GTA 6" — AI truck-in-Vice-City trend (ViralDose, Dec 3 post) — displaced Dec 2 evening Top 10 #1; Banana Leaf Flying AI — AI comedy, banana-leaf wings over crocodile river (ViralDose, Dec 3 post) — displaced Dec 2 evening Top 10 #2; "Drunk Santa" AI clips — Christmas AI wave (ViralDose, Dec 3 post) — displaced Dec 2 evening Top 10 #3; "Christmas Hug From Heaven" — AI festive hug with a lost loved one (ViralDose, Dec 3 post) — displaced Dec 2 evening Top 10 #4; "AI Grandma" videos — Christmas AI wave (ViralDose, Dec 3 post) — displaced Dec 2 evening Top 10 #5; "Last Christmas X Phat winter dance" — winter dance to Wham!'s "Last Christmas" (Virlo, Dec 3) — displaced Dec 3 morning Top 10 #1; "Sajan Sajan - Dark Flip" — Bollywood dark-flip remix (Virlo, Dec 3) — displaced Dec 3 morning Top 10 #2; "Midnight Dreamer" — Giulio Cercato (Virlo, Dec 3) — displaced Dec 3 morning Top 10 #3; "Christmas Vibes" — AndrisMusic (Virlo, Dec 3) — displaced Dec 3 morning Top 10 #4; "Ultio" — HEALER (Virlo, Dec 3) — displaced Dec 3 morning Top 10 #5; "Snowman" — Sia (Tracygram, Dec 3) — displaced Dec 3 morning Top 10 #6; "Louie V (feat. Gurlez Akhtar)" — Cheema Y, Gur Sidhu (Tracygram, Dec 3) — displaced Dec 3 morning Top 10 #7; "She say do you love me makeup transition" — God's Plan / Love Me mashup, before-and-after transition (Virlo, Dec 4) — TikTok-not-yet item, 178 new TikTok creators this week, fewer than 3 Reels so far; appendix only, not a Reels trend yet; When life gives you… (SocialBee, Nov 26); These can coexist btw (SocialBee, Nov 26); LOVE letters stop-motion (love me snippet); Them Changes; Lady Killers II; Good Girls Go Bad; This Is Private Property; Grr Mondays; About You book/reader/location split-screen; La La La; Hooligan; FYA; Boom Clap; I Know What You Want x Madison Calley; My Moon My Man (Abachia); Original audio (bydastann); Twinkling Lights (Reimagined) — Auni (Virlo songs #10, 30 new Reels/7d) (Dec 9 Top 10); Kya Baat Hai (feat. Pranjal Dahiya) — Bintu Pabra, Manisha Sharma (Virlo breakout, 9 videos/7d) (Dec 9 Top 10); Aeroplane (From "Think Indie") — Paal Dabba (Virlo songs #9, 26 new Reels/7d) — RETURNING to the top 15 after dropping out Dec 10; already seen before that; Saxophone Getting Louder — NDIOUGA KÉBÉ RECORDS (Virlo songs #10, 26 new Reels/7d) (Dec 10 Top 10); 1920's Romantic Love — Harbour House (Virlo breakout, 9 videos/7d) (Dec 10 Top 10); Labyrinth — Alex Hieu (Virlo breakout, 9 videos/7d, 12/30d); Elf on the Shelf proof and ideas — Virlo formats #1, 6 Reels; December Magic — Peaceful Reveries (Virlo songs #1, 200 new Reels/7d); Love is Blind (feat. Jung Kook of BTS) — CODE KUNST, Jung Kook (Virlo songs #4, 34 new Reels/7d); The End Of The World (From "Avengers: Doomsday") — SIENNA SPIRO (Virlo songs #11, 27 new Reels/7d); Malang (Title Track) — Ved Sharma, Kunaal Vermaa, Haarsh Limbachiyaa (Virlo breakout, 23 videos/7d); Timeless (Instrumental) [feat. Playboi Carti] — The Weeknd (Virlo songs #12, 26 new Reels/7d); Last Friday Night (T.G.I.F.) — Katy Perry (Virlo breakout, 15 videos/7d). Canva/template/app-promo posts were filtered out before this list (see scrub file). Engagement: engagement not verified (UNVERIFIED engagement). Score: virality 3/5 + growth 3/5 + sentiment 4/5 = 10/15.</description>
       <category>instagram</category>
       <category>culture</category>
       <category>New</category>
       <category>Trend-scrub appendix</category>
     </item>
-  </channel>
+</channel>
 </rss>
